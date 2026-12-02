@@ -21,6 +21,7 @@ const navItems = [
   { id: "skills", label: i18n.nav.skills },
   { id: "experience", label: i18n.nav.experience },
   { id: "impact", label: i18n.nav.impact },
+  { id: "projects", label: i18n.nav.projects },
   { id: "teaching", label: i18n.nav.teaching },
   { id: "certifications", label: i18n.nav.certifications },
   { id: "beyond", label: i18n.nav.beyond },
@@ -54,7 +55,7 @@ const navItems = [
 
       <!-- Desktop Nav Links -->
       {!bilingual && (
-        <div class="desktop-nav hidden items-center gap-5 lg:gap-7 md:flex">
+        <div class="desktop-nav hidden items-center gap-4 xl:flex 2xl:gap-6">
           {navItems.map((item) => (
             <a href={sectionHref(item.id)} class="nav-link">{item.label}</a>
           ))}
@@ -181,7 +182,7 @@ const navItems = [
     display: none;
   }
 
-  @media (max-width: 767.98px) {
+  @media (max-width: 1279.98px) {
     .mobile-menu-btn {
       display: inline-flex;
     }
@@ -251,6 +252,7 @@ const navItems = [
   .mobile-drawer.nav-open .mobile-nav-link:nth-child(6) { transition-delay: 0.26s; }
   .mobile-drawer.nav-open .mobile-nav-link:nth-child(7) { transition-delay: 0.3s; }
   .mobile-drawer.nav-open .mobile-nav-link:nth-child(8) { transition-delay: 0.34s; }
+  .mobile-drawer.nav-open .mobile-nav-link:nth-child(9) { transition-delay: 0.38s; }
 
   :global(body.nav-menu-open) {
     overflow: hidden;

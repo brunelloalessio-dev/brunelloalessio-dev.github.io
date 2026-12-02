@@ -9,6 +9,11 @@ interface Props {
 const { locale } = Astro.props;
 const i18n = t(locale);
 
+const badgeLetter = (name: string) => {
+  const letter = name.match(/[A-Za-z]/);
+  return letter ? letter[0].toUpperCase() : name.charAt(0);
+};
+
 const icons: Record<string, string> = {
   React: "/icons/react.svg",
   TypeScript: "/icons/typescript.svg",
@@ -35,7 +40,7 @@ const icons: Record<string, string> = {
     <div class="mx-auto flex max-w-4xl flex-col gap-10">
       {
         i18n.skills.groups.map((group, index) => (
-          <div class:list={["fade-in", index === 1 && "opacity-80"]}>
+          <div class:list={["fade-in", index === i18n.skills.groups.length - 1 && "opacity-80"]}>
             <h3 class="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
               {group.label}
             </h3>
@@ -46,7 +51,7 @@ const icons: Record<string, string> = {
                     <img src={icons[name]} alt="" class="h-5 w-5" loading="lazy" />
                   ) : (
                     <span class="flex h-5 w-5 items-center justify-center rounded bg-accent/10 text-[10px] font-bold text-accent">
-                      {name.charAt(0)}
+                      {badgeLetter(name)}
                     </span>
                   )}
                   <span>{name}</span>

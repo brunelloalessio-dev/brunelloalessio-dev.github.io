@@ -21,12 +21,6 @@ const tracks = i18n.teaching.tracks;
       <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-accent-soft"></div>
     </div>
 
-    <div class="fade-in mx-auto mb-10 max-w-3xl text-center">
-      <p class="text-base leading-relaxed text-text-secondary sm:text-lg">
-        {i18n.teaching.intro}
-      </p>
-    </div>
-
     <div class="stagger-grid mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
       {
         tracks.map((track) => (
@@ -38,6 +32,16 @@ const tracks = i18n.teaching.tracks;
             <p class="text-sm leading-relaxed text-text-secondary sm:text-base">
               {track.description}
             </p>
+            {track.topics.length > 0 && (
+              <ul class="mt-4 space-y-2">
+                {track.topics.map((topic) => (
+                  <li class="flex gap-3 text-sm leading-relaxed text-text-secondary">
+                    <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-soft" aria-hidden="true"></span>
+                    <span>{topic}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </article>
         ))
       }

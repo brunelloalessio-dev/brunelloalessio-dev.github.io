@@ -4,7 +4,8 @@
     "skills": "Skills",
     "experience": "Experience",
     "impact": "Impact",
-    "teaching": "Teaching",
+    "projects": "Projects",
+    "teaching": "Sharing",
     "certifications": "Certifications",
     "beyond": "Beyond code",
     "contact": "Contact",
@@ -21,7 +22,7 @@
     "greeting": "Hi, I'm",
     "name": "Alessio Brunello",
     "role": "Frontend Tech Lead · AI-augmented delivery",
-    "tagline": "I design scalable frontend systems, lead team delivery, and fold agentic workflows into everyday engineering — with measurable impact on speed, quality, and UX.",
+    "tagline": "Enterprise frontend in React and TypeScript, and a method for using AI in a team without losing control of quality and security.",
     "cta_primary": "Learn More",
     "cta_secondary": "Get in Touch",
     "chat_status": "Treviso",
@@ -29,10 +30,10 @@
     "chat_photo": "Profile photo · just sent"
   },
   "about": {
-    "title": "About Me",
-    "description": "I'm a Frontend Tech Lead with 10+ years on enterprise web and mobile products. At Bludata I own about 80% of the frontend: UI architecture, a shared design system in a monorepo, and keyboard accessibility. I'm also starting to contribute on the backend.",
-    "description2": "Day to day the work is React and TypeScript, with code review and automated tests holding the quality bar.",
-    "description3": "Open to networking and interesting opportunities.",
+    "title": "About",
+    "description": "I'm a Frontend Tech Lead with over 10 years on enterprise web and mobile products. I lead 2 frontend developers and I'm the person the product group comes to for frontend review: nearly all of the frontend goes through me, as the author or as the reviewer.",
+    "description2": "I work in React and TypeScript on a monorepo with a design system. I've taken two legacy backends to .NET. I follow AI closely, and only what holds up when we look at the data gets into the team.",
+    "description3": "Open to networking, interesting opportunities, and AI workshops.",
     "stats": {
       "years": "10+",
       "years_label": "Years of Experience",
@@ -45,8 +46,12 @@
     "subtitle": "What I use now, and the stack I started from",
     "groups": [
       {
-        "label": "Now",
-        "items": ["React", "TypeScript", "Design system", "Tailwind CSS", "React Native", "Flutter", "Playwright"]
+        "label": "Frontend and mobile",
+        "items": ["React", "TypeScript", "Nx", "MUI", "React Hook Form", "Design system", "Tailwind CSS", "React Native", "Flutter"]
+      },
+      {
+        "label": "Test, AI, and backend",
+        "items": ["Playwright", "Claude Code", ".NET"]
       },
       {
         "label": "At the start",
@@ -66,16 +71,18 @@
           "title": "Frontend Tech Lead",
           "period": "2023 — Present",
           "points": [
-            "Leading a team of 2–3 on web and mobile products",
-            "Design system and monorepo; production releases every 3 weeks",
-            "Keyboard accessibility and early backend contributions"
+            "I lead 2 frontend developers and I'm the person the product group comes to for frontend review",
+            "Nx monorepo and design system; a release every 3 weeks across three environments; keyboard accessibility",
+            "I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method",
+            "Two legacy REST backends migrated to .NET 10, checked by comparing responses with the old service",
+            "AI features in the product since 2024 (AI-generated filters, a chatbot) and most of the mobile app team's backlog"
           ]
         },
         {
           "title": "Senior Frontend Developer",
           "period": "2020 — 2023",
           "points": [
-            "React and TypeScript architecture, and the start of the ExtJS migration",
+            "React and TypeScript architecture, and the migration of a project from ExtJS to React, before AI arrived",
             "Mobile apps with React Native and Flutter",
             "Mentorship: a junior productive in about a month"
           ]
@@ -101,43 +108,212 @@
   },
   "impact": {
     "title": "Impact",
-    "subtitle": "One slice of the work, told without confidential detail",
-    "eyebrow": "Case study",
-    "stat": {
-      "value": "≈ 2×",
-      "label": "stories and tasks closed per sprint"
+    "subtitle": "What I built, what changed, and what the numbers don't say",
+    "context": "Enterprise cloud ERP for retail · React and TypeScript monorepo",
+    "intro": "I took the frontend team from people using AI on their own to a shared method: knowledge versioned in the repository, automated reviews running in parallel, and rules that enforce themselves.",
+    "labels": {
+      "problem": "Problem",
+      "did": "What I did",
+      "result": "Result"
     },
-    "case": {
-      "title": "AI-augmented delivery in the team",
-      "context": "Bludata · cloud management platform · engineering team",
-      "problem": {
-        "label": "Problem",
-        "text": "We needed to speed up delivery on a large enterprise ERP without lowering the bar on review, testing, and UX — and without leaving AI as a one-off experiment."
+    "stats": [
+      {
+        "value": "64 · 9 · 8",
+        "label": "skills, agents, and hooks designed in 10 months"
       },
-      "approach": {
-        "label": "Approach",
-        "text": "We made Claude Code and agentic workflows part of the daily method: skills and conventions in the monorepo, internal courses and end-of-sprint sharing (~10 people, 1–2 hours), AI-assisted automated tests, and a Playwright e2e suite."
+      {
+        "value": "~1 in 4",
+        "label": "changes corrected by automated review before commit"
       },
-      "result": {
-        "label": "Result",
-        "text": "Roughly 2× stories and tasks closed per sprint for nearly every teammate, with quality and review kept high; faster mockups and prototypes; an AI ecosystem that keeps improving."
+      {
+        "value": "< 3 min",
+        "label": "for a parallel review, down from 7–10 minutes"
+      },
+      {
+        "value": "5 → 1",
+        "label": "AI tools consolidated into one versioned environment"
       }
+    ],
+    "cases": [
+      {
+        "title": "A shared AI ecosystem in the monorepo",
+        "problem": "People used AI on their own, each in their own way: no shared knowledge, no rules you could check, no automatic controls. On a large codebase, with a lot of legacy and strict visual conventions, an AI that invents patterns costs more than it saves.",
+        "did": [
+          {
+            "text": "A skill-based knowledge base: patterns, internal APIs, conventions, and the traps in the monorepo.",
+            "items": []
+          },
+          {
+            "text": "One rules file for people and for AI, each rule with a “do this instead”.",
+            "items": []
+          },
+          {
+            "text": "Parallel review before commit: plan, code, visuals (using the designer’s rules), and E2E tests. Two correction cycles at most, then a person decides.",
+            "items": []
+          },
+          {
+            "text": "All of it versioned in the repository: clone it and you already have the rules, skills, agents, and hooks. The rule “update the skill in the same task” keeps the knowledge in step with the code.",
+            "items": []
+          }
+        ],
+        "result": "About 1 implementation in 4 gets corrections before commit. Teammates maintain the skills for their own domain, one of them is replicating the stack in another repository, and QA tests with AI using a skill they wrote themselves."
+      },
+      {
+        "title": "Treating AI like a colleague you have to check",
+        "problem": "Written rules were not enough: the AI ignored them. Small changes came with a ceremony that was out of proportion, one reviewer approved almost everything without reading, and the models are billed by use.",
+        "did": [
+          {
+            "text": "If a rule matters, it becomes a hook. The hooks cover:",
+            "items": [
+              "protected branches and risky shell commands",
+              "sensitive files",
+              "any on new code",
+              "confirmation before writing to email and Teams",
+              "a check on workflow cost"
+            ]
+          },
+          {
+            "text": "I measure before I change anything: I chose the reviewer’s effort by replaying real reviews, and I dropped a smaller model after trying it on real prompts.",
+            "items": []
+          },
+          {
+            "text": "I corrected the reviewers: a mandatory spot check for whoever approves plans, and a count of files read for whoever reviews the code.",
+            "items": []
+          },
+          {
+            "text": "I prune: unused skills go, and descriptions get shorter.",
+            "items": []
+          },
+          {
+            "text": "Commit, push, Jira, and sending still wait for a person to approve them.",
+            "items": []
+          }
+        ],
+        "result": "Parallel reviews went from 7–10 minutes to under 3. On my machine, more than 120 risky commands were stopped over 5 months before they ran. More than 10 tools and configurations tried and dropped, and five AI tools consolidated into one."
+      },
+      {
+        "title": "Two backend migrations, from a frontend lead",
+        "problem": "Two legacy REST backends to move to .NET 10 without changing what clients see.",
+        "did": [
+          {
+            "text": "A checkable acceptance bar: the new service has to answer like the old one, compared against real responses we saved (golden tests). The method from the first migration became documentation, and the second one reused it.",
+            "items": []
+          }
+        ],
+        "result": "Two services migrated. The second migration was faster than the first, because the method was already written down."
+      }
+    ],
+    "timeline": {
+      "title": "How I got here",
+      "steps": [
+        {
+          "when": "2024 – Jan 2026",
+          "title": "Individual AI",
+          "text": "AI features in the product for customers; for development, AI used by individuals."
+        },
+        {
+          "when": "Feb – Mar 2026",
+          "title": "Knowledge base",
+          "text": "The first shared skills in the monorepo (13 on the first day) and the first review agents."
+        },
+        {
+          "when": "Apr – Jun 2026",
+          "title": "More tools",
+          "text": "Guardrails, visual review with the designer’s rules, and a flow for handing stories over."
+        },
+        {
+          "when": "Jul – Aug 2026",
+          "title": "Consolidation",
+          "text": "One tool and one versioned source, the first hooks, reviews tuned to the model and the effort."
+        },
+        {
+          "when": "Sep – Dec 2026",
+          "title": "Measurement and governance",
+          "text": "Periodic audits, pruning, hooks for risky commands and cost, an E2E test reviewer, and sharing with the team."
+        }
+      ]
+    },
+    "also": {
+      "title": "Also",
+      "items": [
+        "I led the expansion of the Playwright E2E suite: from a product document on the critical features to a staged plan and dozens of specs in a week. Two colleagues started the suite.",
+        "PRs with a structured description (Problem / Fix / Checks / Try this): it’s now the norm for me and for teammates, including outside frontend."
+      ]
+    },
+    "honest": {
+      "title": "Honest numbers",
+      "text": "I don’t write that the team is X times faster: the data I have can’t separate the effect of AI from other factors, such as people who joined the team. What I can show is the system I built, the checks it runs, and how my own work changed. I still ship at least at the pace I did before, and along the way I built the AI platform, I’m the main reviewer of frontend PRs, I wrote most of a second team’s backlog, and I moved two legacy backends to .NET."
     }
   },
-  "teaching": {
-    "title": "Teaching & Sharing",
-    "subtitle": "I turn AI novelty into skills people can use — and I share them with the team",
-    "intro": "I run internal courses and, at the end of each sprint, an hour or two of sharing with about ten people. The point is to make AI usable in the work, not a side experiment.",
-    "tracks": [
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Public code and work outside the company",
+    "external": "opens in a new tab",
+    "items": [
       {
-        "level": "Internal",
-        "title": "AI for everyday life",
-        "description": "Hands-on sessions on using AI assistants to write better, organize work, research faster, and reclaim time — without feeling overwhelmed by the tech."
+        "title": "claude-mods",
+        "description": "Plugins for Claude Code, shipped as a marketplace. status-band sits above the prompt and shows the git branch and status, the review outcome, the model, context, effort, limits, and cost. commit-graph opens the commit graph in a panel next to the chat. TypeScript, with validated manifests and tests.",
+        "credit": "status-band is derived from Alessandro Pavan’s fascia-gate.",
+        "badge": "",
+        "stack": "",
+        "href": "https://github.com/brunelloalessio-dev/claude-mods",
+        "link": "github.com/brunelloalessio-dev/claude-mods",
+        "side": false
       },
       {
-        "level": "Internal · Sprint",
+        "title": "Pixel Companion",
+        "description": "A VS Code extension: an animated companion in the sidebar that reacts to coding activity and to AI responses. A priority state machine with anti-flicker, 5 adapters on an event bus, a procedural WebGL background with GLSL shaders, and a dual webpack bundle. A personal project.",
+        "credit": "",
+        "badge": "",
+        "stack": "",
+        "href": "https://github.com/brunelloalessio-dev/pokemon-vscode-extension",
+        "link": "github.com/brunelloalessio-dev/pokemon-vscode-extension",
+        "side": false
+      },
+      {
+        "title": "This portfolio",
+        "description": "Astro, Italian and English, light and dark theme, and a CV you can print to PDF.",
+        "credit": "",
+        "badge": "",
+        "stack": "",
+        "href": "https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
+        "link": "github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
+        "side": false
+      },
+      {
+        "title": "Crivalcarni",
+        "description": "A showcase site for a wholesale meat company in the Treviso area: a catalog, an FAQ, local SEO, cookie consent that loads the map only on request, and a skip-to-content link.",
+        "credit": "",
+        "badge": "Side project",
+        "stack": "Astro, Tailwind CSS",
+        "href": "https://crivalcarni.com",
+        "link": "crivalcarni.com",
+        "side": true
+      }
+    ]
+  },
+  "teaching": {
+    "title": "Sharing",
+    "subtitle": "I follow AI closely, and what holds up when I test it becomes a practice the team actually uses.",
+    "tracks": [
+      {
+        "level": "Internal · end of every sprint",
         "title": "AI for development",
-        "description": "Workflows with Claude Code, Cursor, Grok, and MCP: agentic coding, shared skills, effective prompting, and bringing AI into the delivery cycle. Strong internal feedback."
+        "description": "At the end of every sprint, every 3 weeks, I bring the team what I’ve tried and measured. At the first structured session of the internal AI lab, in November 2026, I presented 6 of the 9 topics.",
+        "topics": [
+          "workflow and effort",
+          "skills and agents",
+          "worktrees for working on several branches",
+          "step-by-step development led by a main session",
+          "when to use chat and when to use Claude Code",
+          "daily reports generated from the boards for standups, at a colleague’s request"
+        ]
+      },
+      {
+        "level": "Outside the company · on request",
+        "title": "AI for everyday life",
+        "description": "Practical courses for people who don’t write code: writing better, organizing work, doing research, and saving time without feeling overwhelmed. An advanced version is available on request.",
+        "topics": []
       }
     ]
   },
@@ -159,7 +335,7 @@
       {
         "icon": "tech",
         "title": "Curiosity",
-        "description": "I like understanding how things work and trying them when they're useful, not collecting them."
+        "description": "I like understanding how things work: when something new comes out, I'm among the first to try it. Then only what is actually useful stays."
       }
     ]
   },
@@ -184,7 +360,7 @@
   },
   "contact": {
     "title": "Contact",
-    "subtitle": "Open to networking and interesting career opportunities",
+    "subtitle": "Open to networking, job opportunities, and AI workshops",
     "email": {
       "label": "Email",
       "value": "orecchia.mobiletto.0h@icloud.com",
@@ -220,7 +396,7 @@
   },
   "cv": {
     "meta_title": "Resume — Alessio Brunello",
-    "meta_description": "Resume of Alessio Brunello, Frontend Tech Lead · AI-augmented delivery. React, TypeScript, UI architecture, and AI-assisted delivery.",
+    "meta_description": "Resume of Alessio Brunello, Frontend Tech Lead · AI-augmented delivery. Enterprise frontend in React and TypeScript, and a method for using AI in a team without losing control of quality and security.",
     "back": "Back to portfolio",
     "print": "Print / Save PDF",
     "lang_switch": "IT",
@@ -232,29 +408,29 @@
     "linkedin_url": "https://www.linkedin.com/in/alessio-brunello-dev",
     "github_url": "https://github.com/brunelloalessio-dev",
     "summary_title": "Profile",
-    "summary": "Frontend Tech Lead with 10+ years at Bludata. I design scalable web and mobile systems (owning ~80% of the frontend), lead a small high-impact team, and bring Claude Code, agentic workflows, and shared methods into everyday delivery. Concrete result: about 2× stories/tasks closed per sprint, with quality held by review and automated tests. Open to interesting opportunities.",
+    "summary": "Frontend Tech Lead with over 10 years at Bludata, on enterprise web and mobile products in React and TypeScript. I lead 2 frontend developers and I'm the person the product group comes to for frontend review. I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method, and I moved two legacy backends to .NET. Open to interesting opportunities and AI workshops.",
     "experience_title": "Experience",
     "company": "Bludata S.r.l.",
     "company_period": "December 2015 — Present",
     "company_location": "Treviso, Italy",
-    "company_intro": "Cloud management platform for specialized retail (5000+ clients in Italy). Internal path from internship/apprenticeship to Frontend Tech Lead. Legacy migration (~3–4 MB compressed code): ExtJS → React in under a year, then faster growth with AI.",
+    "company_intro": "Cloud ERP for specialized retail (5000+ clients in Italy). Internal path from internship and apprenticeship to Frontend Tech Lead. An ExtJS-to-React migration led before AI, then accelerated with AI.",
     "roles": [
       {
         "title": "Frontend Tech Lead",
         "period": "2023 — Present",
         "points": [
-          "Leading a frontend team of 2–3 developers; owning roughly 80% of the frontend across web and mobile products",
-          "Technical owner of the enterprise cloud platform, design system/monorepo, and UI architecture decisions",
-          "AI-augmented delivery (agentic Claude Code, shared skills, internal courses): ~2× stories/tasks per sprint, with Playwright e2e and AI-assisted tests",
-          "Releases every 3 weeks; production-bug hotfixes by the next day; keyboard accessibility; ~30% test coverage on a very large ERP",
-          "Agile cross-functional collaboration; early backend contributions"
+          "I lead 2 frontend developers; the go-to for frontend review across the product group",
+          "Nx monorepo and design system; a release every 3 weeks across three environments; keyboard accessibility",
+          "Monorepo AI ecosystem: 64 skills, 9 agents, and 8 hooks in 10 months; parallel automated reviews before every commit; 5 AI tools consolidated into one. Teammates also maintain the skills for their domain",
+          "Two legacy REST backends migrated to .NET 10 with golden tests",
+          "Expansion of the Playwright E2E suite; AI features in the product since 2024; most of the mobile app team's backlog"
         ]
       },
       {
         "title": "Senior Frontend Developer",
         "period": "2020 — 2023",
         "points": [
-          "Enterprise frontend architecture and development with React and TypeScript; kicked off the ExtJS → React migration",
+          "Enterprise frontend architecture and development with React and TypeScript; migration of a project from ExtJS to React, before AI",
           "Cross-platform mobile apps with React Native and Flutter",
           "Real-time dashboards, PWAs, and GDPR-compliant delivery",
           "Mentorship and code review; junior onboarding productive in about a month"
@@ -286,15 +462,19 @@
       },
       {
         "label": "UI & Styling",
-        "items": "SCSS/SASS, Tailwind CSS, design systems, UI architecture, keyboard a11y"
+        "items": "SCSS/SASS, Tailwind CSS, Nx, MUI, React Hook Form, design systems, UI architecture, keyboard a11y"
       },
       {
         "label": "Mobile & Data",
         "items": "React Native, Flutter, D3.js, PWA"
       },
       {
+        "label": "Backend",
+        "items": ".NET (REST migrations, golden tests)"
+      },
+      {
         "label": "AI & Tooling",
-        "items": "Claude Code, Cursor, Grok, MCP, agentic workflows, Playwright, Prompt Engineering"
+        "items": "Claude Code (skills, agents, hooks), MCP, agentic workflows, Playwright, prompt engineering"
       },
       {
         "label": "Methods",
@@ -349,12 +529,13 @@
       }
     ],
     "teaching_title": "Teaching & sharing",
-    "teaching": "Internal AI courses already delivered, plus end-of-sprint sharing (~10 people, 1–2 hours) — from everyday productivity to agentic workflows with Claude Code, Cursor, Grok, and MCP.",
+    "teaching": "AI sharing at the end of every sprint; at the first structured session of the internal AI lab (Nov 2026) I presented 6 of the 9 topics. AI courses for non-developers outside the company.",
     "footnote": "Web version · use “Print / Save PDF” to download the resume (Junior role omitted in the PDF)."
   },
   "footer": {
     "rights": "All rights reserved.",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "made_with": "Built with Astro and Claude Code"
   },
   "privacy": {
     "meta_title": "Privacy — Alessio Brunello",

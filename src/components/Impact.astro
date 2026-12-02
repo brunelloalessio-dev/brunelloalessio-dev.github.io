@@ -7,49 +7,190 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const i18n = t(locale);
-const impact = i18n.impact;
-const steps = [impact.case.problem, impact.case.approach, impact.case.result];
+const impact = t(locale).impact;
 ---
 
 <section id="impact" class="relative py-24 sm:py-32">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <div class="fade-in mb-16 text-center">
+    <div class="fade-in mb-10 text-center">
       <h2 class="text-gradient mb-4 text-3xl font-bold sm:text-4xl">{impact.title}</h2>
       <p class="mx-auto max-w-2xl text-text-secondary">{impact.subtitle}</p>
       <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-accent-soft"></div>
+      <p class="mx-auto mt-6 max-w-2xl text-sm text-text-secondary">{impact.context}</p>
     </div>
 
-    <article class="fade-in glass card-surface mx-auto max-w-4xl rounded-2xl p-6 sm:p-10">
-      <div class="mb-8">
-        <span class="mb-3 inline-block rounded-lg bg-accent/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-accent">
-          {impact.eyebrow}
-        </span>
-        <h3 class="text-2xl font-bold text-text-primary sm:text-3xl">{impact.case.title}</h3>
-        <p class="mt-2 text-sm text-text-secondary">{impact.case.context}</p>
-      </div>
+    <p class="fade-in mx-auto mb-12 max-w-3xl text-center text-base leading-relaxed text-text-secondary sm:text-lg">
+      {impact.intro}
+    </p>
 
-      <div class="mb-8 flex flex-wrap items-end gap-x-5 gap-y-2 border-b border-[color:var(--color-glass-border)] pb-8">
-        <p class="text-6xl font-extrabold leading-none tracking-tight text-accent sm:text-7xl">
-          {impact.stat.value}
-        </p>
-        <p class="max-w-[16rem] pb-1 text-sm leading-snug text-text-secondary sm:text-base">
-          {impact.stat.label}
-        </p>
-      </div>
+    <ul class="fade-in mx-auto mb-16 grid max-w-6xl grid-cols-2 gap-4 lg:grid-cols-4">
+      {
+        impact.stats.map((stat) => (
+          <li class="glass card-surface rounded-2xl p-5 sm:p-6">
+            <p class="text-2xl font-extrabold tracking-tight text-accent sm:text-3xl">{stat.value}</p>
+            <p class="mt-2 text-sm leading-snug text-text-secondary">{stat.label}</p>
+          </li>
+        ))
+      }
+    </ul>
 
-      <div class="stagger-grid grid gap-6">
-        {
-          steps.map((step) => (
-            <div class="stagger-item rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
-              <h4 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
-                {step.label}
-              </h4>
-              <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{step.text}</p>
+    <div class="mx-auto flex max-w-4xl flex-col gap-6">
+      {
+        impact.cases.map((item) => (
+          <article class="fade-in glass card-surface rounded-2xl p-6 sm:p-10">
+            <h3 class="text-2xl font-bold text-text-primary sm:text-3xl">{item.title}</h3>
+            <div class="mt-8 grid gap-6">
+              <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
+                <h4 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
+                  {impact.labels.problem}
+                </h4>
+                <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.problem}</p>
+              </div>
+              <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
+                <h4 class="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
+                  {impact.labels.did}
+                </h4>
+                {item.did.length === 1 && item.did[0].items.length === 0 ? (
+                  <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.did[0].text}</p>
+                ) : (
+                  <ul class="space-y-3">
+                    {item.did.map((block) => (
+                      <li class="text-sm leading-relaxed text-text-secondary sm:text-base">
+                        <span class="flex gap-3">
+                          <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-soft" aria-hidden="true"></span>
+                          <span>{block.text}</span>
+                        </span>
+                        {block.items.length > 0 && (
+                          <ul class="mt-2 space-y-2 pl-8">
+                            {block.items.map((hook) => (
+                              <li class="flex gap-3">
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent/50" aria-hidden="true"></span>
+                                <span>
+                                  {hook.startsWith("any ") ? (
+                                    <>
+                                      <code class="rounded bg-accent/10 px-1 py-0.5 text-[0.85em] text-text-primary">any</code>
+                                      {hook.slice(3)}
+                                    </>
+                                  ) : (
+                                    hook
+                                  )}
+                                </span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+              <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
+                <h4 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
+                  {impact.labels.result}
+                </h4>
+                <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.result}</p>
+              </div>
             </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <div class="fade-in mx-auto mt-16 max-w-6xl">
+      <h3 class="mb-8 text-center text-xl font-bold text-text-primary sm:text-2xl">{impact.timeline.title}</h3>
+      <ol class="impact-timeline">
+        {
+          impact.timeline.steps.map((step) => (
+            <li class="impact-timeline__step">
+              <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent-soft">{step.when}</p>
+              <h4 class="mt-2 text-base font-bold text-text-primary">{step.title}</h4>
+              <p class="mt-2 text-sm leading-relaxed text-text-secondary">{step.text}</p>
+            </li>
           ))
         }
-      </div>
-    </article>
+      </ol>
+    </div>
+
+    <div class="fade-in mx-auto mt-16 max-w-4xl">
+      <h3 class="mb-4 text-xl font-bold text-text-primary">{impact.also.title}</h3>
+      <ul class="space-y-3">
+        {
+          impact.also.items.map((entry) => (
+            <li class="flex gap-3 text-sm leading-relaxed text-text-secondary sm:text-base">
+              <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-soft" aria-hidden="true"></span>
+              <span>{entry}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <aside class="impact-honest fade-in mx-auto mt-16 max-w-4xl rounded-2xl p-6 sm:p-8">
+      <h3 class="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">{impact.honest.title}</h3>
+      <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{impact.honest.text}</p>
+    </aside>
   </div>
 </section>
+
+<style>
+  .impact-honest {
+    border: 1px solid var(--color-glass-border);
+    background: color-mix(in oklab, var(--color-bg-secondary) 72%, transparent);
+  }
+
+  .impact-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .impact-timeline__step {
+    position: relative;
+    padding: 0 0 1.5rem 1.35rem;
+    border-left: 1px solid var(--color-glass-border);
+  }
+
+  .impact-timeline__step:last-child {
+    padding-bottom: 0;
+  }
+
+  .impact-timeline__step::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 0.2rem;
+    width: 9px;
+    height: 9px;
+    border-radius: 999px;
+    background: var(--color-bg-primary);
+    border: 2px solid var(--color-accent);
+  }
+
+  @media (min-width: 1280px) {
+    .impact-timeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .impact-timeline__step,
+    .impact-timeline__step:last-child {
+      padding: 1.15rem 0.15rem 0 0;
+      border-left: 0;
+      border-top: 1px solid var(--color-glass-border);
+    }
+
+    .impact-timeline__step::before {
+      left: 0;
+      top: -5px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .impact-timeline__step {
+      transition: none;
+    }
+  }
+</style>

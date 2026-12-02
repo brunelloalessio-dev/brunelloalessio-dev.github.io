@@ -5,7 +5,7 @@ let dispose: (() => void) | null = null;
 let booted = false;
 let animating = false;
 
-const DESKTOP_MQ = "(min-width: 768px)";
+const DESKTOP_MQ = "(min-width: 1280px)";
 const reducedMotion = () =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

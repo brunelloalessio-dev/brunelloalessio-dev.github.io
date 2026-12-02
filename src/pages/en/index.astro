@@ -6,6 +6,7 @@ import About from "@/components/About.astro";
 import Skills from "@/components/Skills.astro";
 import Experience from "@/components/Experience.astro";
 import Impact from "@/components/Impact.astro";
+import Projects from "@/components/Projects.astro";
 import Teaching from "@/components/Teaching.astro";
 import Certifications from "@/components/Certifications.astro";
 import Beyond from "@/components/Beyond.astro";
@@ -19,7 +20,7 @@ const locale = "en" as const;
 <Layout
   locale={locale}
   title="Alessio Brunello — Frontend Tech Lead · AI-augmented delivery"
-  description="Frontend Tech Lead · AI-augmented delivery. React, TypeScript, UI architecture, and agentic workflows with measurable impact on speed, quality, and UX."
+  description="Frontend Tech Lead · AI-augmented delivery. Enterprise frontend in React and TypeScript, and a method for using AI in a team without losing control of quality and security."
 >
   <Navbar locale={locale} />
 
@@ -29,6 +30,7 @@ const locale = "en" as const;
     <Skills locale={locale} />
     <Experience locale={locale} />
     <Impact locale={locale} />
+    <Projects locale={locale} />
     <Teaching locale={locale} />
     <Certifications locale={locale} />
     <Beyond locale={locale} />
