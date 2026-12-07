@@ -251,6 +251,17 @@
     "external": "opens in a new tab",
     "items": [
       {
+        "title": "Lume",
+        "description": "A chat in Italian for a model that stays on your Mac, with Ollama. The window is the app. On the local network the same chat opens from other computers, and on a phone it installs as a PWA: a home-screen icon, the model still on the Mac. Off that network the page opens and does not find it. You can search the web and ask for an extra reasoning step. It is for anyone who finds a local model awkward to use from the terminal.",
+        "credit": "",
+        "badge": "On a Mac",
+        "stack": "TypeScript, Electron, Ollama",
+        "href": "https://github.com/brunelloalessio-dev/local-llm-ui",
+        "link": "github.com/brunelloalessio-dev/local-llm-ui",
+        "side": false,
+        "lead": true
+      },
+      {
         "title": "claude-mods",
         "description": "Plugins for Claude Code, shipped as a marketplace. status-band sits above the prompt and shows the git branch and status, the review outcome, the model, context, effort, limits, and cost. commit-graph opens the commit graph in a panel next to the chat. TypeScript, with validated manifests and tests.",
         "credit": "status-band is derived from Alessandro Pavan’s fascia-gate.",
@@ -258,7 +269,8 @@
         "stack": "",
         "href": "https://github.com/brunelloalessio-dev/claude-mods",
         "link": "github.com/brunelloalessio-dev/claude-mods",
-        "side": false
+        "side": false,
+        "lead": false
       },
       {
         "title": "Pixel Companion",
@@ -268,7 +280,8 @@
         "stack": "",
         "href": "https://github.com/brunelloalessio-dev/pokemon-vscode-extension",
         "link": "github.com/brunelloalessio-dev/pokemon-vscode-extension",
-        "side": false
+        "side": false,
+        "lead": false
       },
       {
         "title": "This portfolio",
@@ -278,7 +291,8 @@
         "stack": "",
         "href": "https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
         "link": "github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
-        "side": false
+        "side": false,
+        "lead": false
       },
       {
         "title": "Crivalcarni",
@@ -288,7 +302,8 @@
         "stack": "Astro, Tailwind CSS",
         "href": "https://crivalcarni.com",
         "link": "crivalcarni.com",
-        "side": true
+        "side": true,
+        "lead": false
       }
     ]
   },

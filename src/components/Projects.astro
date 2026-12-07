@@ -24,6 +24,7 @@ const projects = t(locale).projects;
           <article
             class:list={[
               "stagger-item glass card-surface flex flex-col rounded-2xl p-6 sm:p-8",
+              item.lead && "lg:col-span-2",
               item.side && "project-card--side lg:col-span-2 lg:max-w-xl",
             ]}
           >
@@ -43,7 +44,14 @@ const projects = t(locale).projects;
                 <span class="sr-only"> ({projects.external})</span>
               </a>
             </h3>
-            <p class="mt-3 text-sm leading-relaxed text-text-secondary sm:text-base">{item.description}</p>
+            <p
+              class:list={[
+                "mt-3 text-sm leading-relaxed text-text-secondary sm:text-base",
+                item.lead && "max-w-3xl",
+              ]}
+            >
+              {item.description}
+            </p>
             {item.credit && (
               <p class="mt-3 text-sm leading-relaxed text-text-secondary">{item.credit}</p>
             )}
