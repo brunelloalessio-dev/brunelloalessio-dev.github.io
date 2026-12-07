@@ -252,9 +252,16 @@
     "items": [
       {
         "title": "Lume",
-        "description": "Chat in italiano per un modello che resta sul tuo Mac, con Ollama. La finestra è l'app. In rete locale la stessa chat si apre da altri computer, e sul telefono si installa come PWA: icona in home, modello sempre sul Mac. Fuori da quella rete la pagina si apre e non lo trova. Si può cercare sul web e chiedere un passaggio di ragionamento in più. È per chi trova scomodo usare un modello locale dal terminale.",
-        "credit": "",
-        "badge": "Sul Mac",
+        "description": "Assistente in italiano che gira sul tuo computer, senza abbonamento e senza account. Il modello resta lì, con Ollama: Lume è la finestra, su Mac e su Windows. In rete locale la stessa chat si apre da altri computer, e sul telefono si installa come PWA. Fuori da quella rete la pagina si apre e non trova il computer.",
+        "points": [
+          "Cerca sul web e mostra le fonti",
+          "Legge una foto e fino a due documenti, anche PDF lunghi",
+          "Prepara il digest delle notizie, anche da solo al mattino",
+          "Raccoglie le chat in progetti, con istruzioni e cose da ricordare",
+          "Legge le risposte ad alta voce"
+        ],
+        "credit": "Chat, allegati e progetti restano sul computer. Escono le ricerche web, se le accendi, e la chat intera solo se scegli un modello online.",
+        "badge": "Mac e Windows",
         "stack": "TypeScript, Electron, Ollama",
         "href": "https://github.com/brunelloalessio-dev/local-llm-ui",
         "link": "github.com/brunelloalessio-dev/local-llm-ui",
@@ -270,7 +277,8 @@
         "href": "https://github.com/brunelloalessio-dev/claude-mods",
         "link": "github.com/brunelloalessio-dev/claude-mods",
         "side": false,
-        "lead": false
+        "lead": false,
+        "points": []
       },
       {
         "title": "Pixel Companion",
@@ -281,7 +289,8 @@
         "href": "https://github.com/brunelloalessio-dev/pokemon-vscode-extension",
         "link": "github.com/brunelloalessio-dev/pokemon-vscode-extension",
         "side": false,
-        "lead": false
+        "lead": false,
+        "points": []
       },
       {
         "title": "Questo portfolio",
@@ -292,7 +301,8 @@
         "href": "https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
         "link": "github.com/brunelloalessio-dev/brunelloalessio-dev.github.io",
         "side": false,
-        "lead": false
+        "lead": false,
+        "points": []
       },
       {
         "title": "Crivalcarni",
@@ -303,7 +313,8 @@
         "href": "https://crivalcarni.com",
         "link": "crivalcarni.com",
         "side": true,
-        "lead": false
+        "lead": false,
+        "points": []
       }
     ]
   },

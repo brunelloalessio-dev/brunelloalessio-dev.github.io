@@ -52,8 +52,25 @@ const projects = t(locale).projects;
             >
               {item.description}
             </p>
+            {item.points.length > 0 && (
+              <ul class:list={["mt-4 space-y-2", item.lead && "max-w-3xl"]}>
+                {item.points.map((point) => (
+                  <li class="flex gap-3 text-sm leading-relaxed text-text-secondary sm:text-base">
+                    <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-soft" aria-hidden="true"></span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
             {item.credit && (
-              <p class="mt-3 text-sm leading-relaxed text-text-secondary">{item.credit}</p>
+              <p
+                class:list={[
+                  "mt-4 text-sm leading-relaxed text-text-secondary",
+                  item.lead && "max-w-3xl",
+                ]}
+              >
+                {item.credit}
+              </p>
             )}
             {item.stack && (
               <p class="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent-soft">{item.stack}</p>
