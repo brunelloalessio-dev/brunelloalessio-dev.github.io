@@ -624,6 +624,10 @@
       "resta a casa tua."
     ],
     "intro": "È il mio garage: il posto dove provo le idee, le rifinisco e le lascio vedere a tutti.",
+    "shots": {
+      "computer": "Fioca sul computer: le chat a sinistra, la candela di una chat nuova al centro",
+      "phone": "Fioca sul telefono, con una chat su come funziona un faro"
+    },
     "columns": [
       {
         "title": "Cos'è",

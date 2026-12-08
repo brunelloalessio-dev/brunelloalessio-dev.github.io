@@ -624,6 +624,10 @@
       "stays at home."
     ],
     "intro": "It's my garage: the place where I try ideas, polish them and leave the door open for anyone to see.",
+    "shots": {
+      "computer": "Fioca on a computer: chats on the left, the candle of a new chat in the middle",
+      "phone": "Fioca on a phone, with a chat about how a lighthouse works"
+    },
     "columns": [
       {
         "title": "What it is",
