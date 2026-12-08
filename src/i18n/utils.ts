@@ -1,7 +1,13 @@
 import it from "./it.json";
 import en from "./en.json";
 
-const translations = { it, en } as const;
+/** Nome del progetto personale. Nei testi è {progetto}: si cambia solo qui. */
+export const PROGETTO = "Fioca";
+
+const conNome = <T>(testi: T): T =>
+  JSON.parse(JSON.stringify(testi).replaceAll("{progetto}", PROGETTO));
+
+const translations = { it: conNome(it), en: conNome(en) };
 
 export type Locale = keyof typeof translations;
 export type TranslationKey = typeof it;

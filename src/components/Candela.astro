@@ -1,0 +1,32 @@
+---
+/** La candela di Fioca, stessi tracciati dell'app. */
+interface Props { size?: number; class?: string }
+const { size = 96, class: extra } = Astro.props;
+---
+
+<span class:list={["candela", extra]} style={`width:${size}px;height:${size}px`} aria-hidden="true">
+  <svg viewBox="0 0 64 64" width="100%" height="100%">
+    <ellipse class="alone" cx="32" cy="40" rx="15" ry="17" fill="#e7a33a" />
+    <path fill="#f4efe6" d="M32 7.7 44.5 32a14.1 14.1 0 1 1-25 0Z" />
+    <path class="lingua" fill="#f2c98a" d="M32 18.5 38.2 33.2a7.2 7.2 0 1 1-12.4 0Z" />
+    <ellipse class="cuore" cx="32" cy="40.3" rx="4.6" ry="7" fill="#e7a33a" />
+  </svg>
+</span>
+
+<style>
+  .candela { display: inline-block; transform-origin: 50% 80%; animation: respiro 3.6s ease-in-out infinite; }
+  svg { overflow: visible; }
+  .alone { filter: blur(5px); opacity: 0.3; transform-origin: 32px 40px; animation: alone 3.6s ease-in-out infinite; }
+  .lingua { transform-origin: 32px 46px; animation: lingua 2.7s ease-in-out infinite; }
+  .cuore { transform-origin: 32px 40px; animation: lingua 2.1s ease-in-out infinite reverse; }
+  @keyframes respiro { 0%, 100% { transform: scale(0.98, 0.95); } 50% { transform: scale(1.01, 1.05); } }
+  @keyframes alone { 0%, 100% { transform: scale(0.8); opacity: 0.18; } 50% { transform: scale(1.4); opacity: 0.5; } }
+  @keyframes lingua {
+    0%, 100% { transform: rotate(0) scale(1); }
+    25% { transform: rotate(-4deg) scale(0.92, 1.18); }
+    60% { transform: rotate(4deg) scale(1.05, 0.9); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .candela, .alone, .lingua, .cuore { animation: none; }
+  }
+</style>

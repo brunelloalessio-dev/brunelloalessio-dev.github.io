@@ -3,6 +3,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Aprendo o chiudendo una parte, le sezioni sotto si spostano.
+document.addEventListener("toggle", () => ScrollTrigger.refresh(), true);
+
 export function initScrollMotion() {
   ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
 
@@ -12,7 +15,7 @@ export function initScrollMotion() {
   const promote = !lite;
 
   if (reduceMotion) {
-    gsap.set([".fade-in", ".stagger-item", ".about-stat", ".experience-card"], {
+    gsap.set([".fade-in", ".stagger-item", ".about-stat"], {
       opacity: 1,
       y: 0,
       x: 0,
@@ -126,64 +129,4 @@ export function initScrollMotion() {
       },
     );
   }
-
-  const timelineLine = document.querySelector<HTMLElement>("[data-timeline-line]");
-  if (timelineLine) {
-    gsap.fromTo(
-      timelineLine,
-      { scaleY: 0 },
-      {
-        scaleY: 1,
-        transformOrigin: "top center",
-        duration: 0.9,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: "#experience",
-          start: "top 75%",
-          once: true,
-          fastScrollEnd: true,
-        },
-      },
-    );
-  }
-
-  document.querySelectorAll<HTMLElement>(".experience-card").forEach((experienceCard) => {
-    gsap.fromTo(
-      experienceCard,
-      { opacity: 0, y: isMobile ? 18 : 0, x: isMobile ? 0 : 16 },
-      {
-        opacity: 1,
-        x: 0,
-        y: 0,
-        duration: 0.7,
-        ease: "power2.out",
-        force3D: promote,
-        scrollTrigger: {
-          trigger: experienceCard,
-          start: "top 88%",
-          once: true,
-          fastScrollEnd: true,
-        },
-      },
-    );
-  });
-
-  document.querySelectorAll<HTMLElement>("[data-timeline-dot]").forEach((experienceDot) => {
-    gsap.fromTo(
-      experienceDot,
-      { scale: 0.6, opacity: 0 },
-      {
-        scale: 1,
-        opacity: 1,
-        duration: 0.4,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: "#experience",
-          start: "top 75%",
-          once: true,
-          fastScrollEnd: true,
-        },
-      },
-    );
-  });
 }

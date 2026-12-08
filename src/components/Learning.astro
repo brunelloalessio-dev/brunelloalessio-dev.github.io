@@ -1,0 +1,26 @@
+---
+import Teaching from "./Teaching.astro";
+import Certifications from "./Certifications.astro";
+import type { Locale } from "@/i18n/utils";
+import { t } from "@/i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = t(locale);
+---
+
+<section id="learning" class="relative py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="fade-in mb-10 text-center">
+      <h2 class="text-gradient mb-4 text-3xl font-bold sm:text-4xl">{i18n.learning.title}</h2>
+      <div class="mx-auto h-1 w-20 rounded-full bg-accent-soft"></div>
+    </div>
+    <div class="mx-auto grid max-w-5xl items-start gap-10 lg:grid-cols-2">
+      <Teaching locale={locale} />
+      <Certifications locale={locale} />
+    </div>
+  </div>
+</section>

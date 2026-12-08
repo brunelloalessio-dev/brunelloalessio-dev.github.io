@@ -20,7 +20,7 @@ const canonicalURL = new URL(redirectUrl, Astro.site);
     <link rel="alternate" hreflang="it" href={canonicalURL.href} />
     <link rel="alternate" hreflang="en" href={new URL("/en/", Astro.site).href} />
     <link rel="alternate" hreflang="x-default" href={canonicalURL.href} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <title>Alessio Brunello</title>
     <script is:inline define:vars={{ redirectUrl }}>
       window.location.replace(redirectUrl);

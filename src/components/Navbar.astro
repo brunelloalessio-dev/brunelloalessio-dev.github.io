@@ -1,4 +1,5 @@
 ---
+import Marchio from "./Marchio.astro";
 import type { Locale } from "@/i18n/utils";
 import { t, getAlternateLocale, withLocale } from "@/i18n/utils";
 
@@ -18,13 +19,9 @@ const onHome = Astro.url.pathname.replace(/\/$/, "") === `/${locale}`;
 const sectionHref = (id: string) => (onHome ? `#${id}` : `${homePath}#${id}`);
 const navItems = [
   { id: "about", label: i18n.nav.about },
-  { id: "skills", label: i18n.nav.skills },
-  { id: "experience", label: i18n.nav.experience },
-  { id: "impact", label: i18n.nav.impact },
+  { id: "garage", label: i18n.nav.garage },
+  { id: "work", label: i18n.nav.work },
   { id: "projects", label: i18n.nav.projects },
-  { id: "teaching", label: i18n.nav.teaching },
-  { id: "certifications", label: i18n.nav.certifications },
-  { id: "beyond", label: i18n.nav.beyond },
   { id: "contact", label: i18n.nav.contact },
 ];
 ---
@@ -44,13 +41,13 @@ const navItems = [
       <a
         href={`/${locale}/`}
         id="nav-logo"
-        class="nav-logo text-xl font-extrabold tracking-tight md:text-2xl"
+        class="nav-logo min-h-11"
         transition:name="brand-logo"
         aria-label="AB — home"
       >
-        <span class="nav-logo__layer nav-logo__layer--cyan" aria-hidden="true">AB</span>
-        <span class="nav-logo__layer nav-logo__layer--magenta" aria-hidden="true">AB</span>
-        <span class="nav-logo__label text-gradient">AB</span>
+        <span class="nav-logo__layer nav-logo__layer--cyan" aria-hidden="true"><Marchio class="nav-logo__segno" /></span>
+        <span class="nav-logo__layer nav-logo__layer--magenta" aria-hidden="true"><Marchio class="nav-logo__segno" /></span>
+        <span class="nav-logo__label text-text-primary"><Marchio class="nav-logo__segno" /></span>
       </a>
 
       <!-- Desktop Nav Links -->
@@ -442,6 +439,12 @@ const navItems = [
       transform 0.3s ease;
   }
 
+  .nav-logo :global(.nav-logo__segno) {
+    display: block;
+    height: 1.75rem;
+    width: auto;
+  }
+
   .nav-logo__label {
     position: relative;
     z-index: 1;
@@ -450,7 +453,7 @@ const navItems = [
   .nav-logo__layer {
     position: absolute;
     left: 0;
-    top: 0;
+    top: calc(50% - 0.875rem);
     opacity: 0;
     pointer-events: none;
     z-index: 0;
@@ -458,12 +461,12 @@ const navItems = [
 
   .nav-logo__layer--cyan {
     color: rgba(56, 189, 248, 0.95);
-    text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+    filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.7));
   }
 
   .nav-logo__layer--magenta {
     color: rgba(217, 70, 239, 0.95);
-    text-shadow: 0 0 10px rgba(217, 70, 239, 0.65);
+    filter: drop-shadow(0 0 5px rgba(217, 70, 239, 0.65));
   }
 
   .nav-logo:hover,

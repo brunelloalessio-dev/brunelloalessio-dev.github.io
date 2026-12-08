@@ -1,4 +1,5 @@
 ---
+import Marchio from "./Marchio.astro";
 import type { Locale } from "@/i18n/utils";
 import { t, getAlternateLocale } from "@/i18n/utils";
 
@@ -25,7 +26,7 @@ const homePath = `/${locale}/`;
   <article class="cv-sheet" aria-label={cv.meta_title}>
     <header class="cv-header">
       <div class="cv-brand">
-        <span class="cv-logo" aria-hidden="true" transition:name="brand-logo">AB</span>
+        <span class="cv-logo" aria-hidden="true" transition:name="brand-logo"><Marchio class="cv-logo__segno" /></span>
         <div>
           <h1 class="cv-name" transition:name="hero-name">Alessio Brunello</h1>
           <p class="cv-role">{cv.role}</p>
@@ -308,6 +309,11 @@ const homePath = `/${locale}/`;
   .cv-sep {
     margin: 0 0.35rem;
     opacity: 0.45;
+  }
+
+  .cv-logo :global(.cv-logo__segno) {
+    width: 62%;
+    height: auto;
   }
 
   .cv-section {

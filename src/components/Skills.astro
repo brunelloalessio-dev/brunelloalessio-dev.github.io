@@ -27,17 +27,14 @@ const icons: Record<string, string> = {
 };
 ---
 
-<section id="skills" class="relative py-24 sm:py-32">
+<div id="skills" class="relative pb-16 sm:pb-20">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <div class="fade-in mb-16 text-center">
-      <h2 class="text-gradient mb-4 text-3xl font-bold sm:text-4xl">
-        {i18n.skills.title}
-      </h2>
-      <p class="text-text-secondary">{i18n.skills.subtitle}</p>
-      <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-accent-soft"></div>
+    <div class="fade-in mx-auto mb-6 max-w-4xl">
+      <h3 class="text-xl font-bold text-text-primary">{i18n.skills.title}</h3>
+      <p class="mt-1 text-sm text-text-secondary">{i18n.skills.subtitle}</p>
     </div>
 
-    <div class="mx-auto flex max-w-4xl flex-col gap-10">
+    <div class="mx-auto flex max-w-4xl flex-col gap-6">
       {
         i18n.skills.groups.map((group, index) => (
           <div class:list={["fade-in", index === i18n.skills.groups.length - 1 && "opacity-80"]}>
@@ -63,4 +60,4 @@ const icons: Record<string, string> = {
       }
     </div>
   </div>
-</section>
+</div>

@@ -100,7 +100,8 @@ const chatLines = [i18n.hero.greeting, i18n.hero.name, i18n.hero.role];
           </div>
         </div>
 
-        <div class="hero-chat-followup mt-8 flex flex-col gap-4 sm:flex-row" data-chat-followup>
+        <div class="hero-chat-followup mt-8" data-chat-followup>
+        <div class="flex flex-col gap-4 sm:flex-row">
           <a
             href="#about"
             class="glass hover-glow inline-flex items-center justify-center rounded-xl px-8 py-3 text-sm font-semibold text-text-primary transition-all hover:bg-white/10"
@@ -116,6 +117,19 @@ const chatLines = [i18n.hero.greeting, i18n.hero.name, i18n.hero.role];
           >
             {i18n.hero.cta_secondary}
           </a>
+        </div>
+
+        <a
+          href="#garage"
+          class="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+        >
+          <svg class="h-5 w-5 shrink-0" viewBox="0 0 64 64" aria-hidden="true">
+            <path fill="#f4efe6" stroke="#e7a33a" stroke-width="2" d="M32 7.7 44.5 32a14.1 14.1 0 1 1-25 0Z"></path>
+            <ellipse cx="32" cy="40.3" rx="4.6" ry="7" fill="#e7a33a"></ellipse>
+          </svg>
+          {i18n.hero.teaser}
+          <span aria-hidden="true">→</span>
+        </a>
         </div>
       </div>
 

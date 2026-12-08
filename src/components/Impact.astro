@@ -7,23 +7,21 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const impact = t(locale).impact;
+const i18n = t(locale);
+const impact = i18n.impact;
 ---
 
-<section id="impact" class="relative py-24 sm:py-32">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <div class="fade-in mb-10 text-center">
-      <h2 class="text-gradient mb-4 text-3xl font-bold sm:text-4xl">{impact.title}</h2>
-      <p class="mx-auto max-w-2xl text-text-secondary">{impact.subtitle}</p>
-      <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-accent-soft"></div>
-      <p class="mx-auto mt-6 max-w-2xl text-sm text-text-secondary">{impact.context}</p>
+<div id="impact" class="mx-auto mt-16 max-w-6xl">
+    <div class="fade-in mx-auto mb-6 max-w-4xl">
+      <h3 class="text-xl font-bold text-text-primary">{impact.title}</h3>
+      <p class="mt-1 text-sm text-text-secondary">{impact.context}</p>
     </div>
 
-    <p class="fade-in mx-auto mb-12 max-w-3xl text-center text-base leading-relaxed text-text-secondary sm:text-lg">
+    <p class="fade-in mx-auto mb-6 max-w-4xl text-base leading-relaxed text-text-secondary sm:text-lg">
       {impact.intro}
     </p>
 
-    <ul class="fade-in mx-auto mb-16 grid max-w-6xl grid-cols-2 gap-4 lg:grid-cols-4">
+    <ul class="fade-in mx-auto mb-6 grid max-w-4xl grid-cols-2 gap-4 lg:grid-cols-4">
       {
         impact.stats.map((stat) => (
           <li class="glass card-surface rounded-2xl p-5 sm:p-6">
@@ -34,22 +32,26 @@ const impact = t(locale).impact;
       }
     </ul>
 
-    <div class="mx-auto flex max-w-4xl flex-col gap-6">
+    <div class="mx-auto flex max-w-4xl flex-col gap-4">
       {
         impact.cases.map((item) => (
-          <article class="fade-in glass card-surface rounded-2xl p-6 sm:p-10">
-            <h3 class="text-2xl font-bold text-text-primary sm:text-3xl">{item.title}</h3>
-            <div class="mt-8 grid gap-6">
+          <article class="fade-in glass card-surface rounded-2xl p-6 sm:p-8">
+            <h4 class="text-lg font-bold text-text-primary sm:text-xl">{item.title}</h4>
+            <h5 class="mt-4 mb-1 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">{impact.labels.result}</h5>
+            <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.result}</p>
+            <details class="apri mt-4">
+            <summary>{i18n.work.case_more}</summary>
+            <div class="grid gap-4 pt-4">
               <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
-                <h4 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
+                <h5 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
                   {impact.labels.problem}
-                </h4>
+                </h5>
                 <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.problem}</p>
               </div>
               <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
-                <h4 class="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
+                <h5 class="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
                   {impact.labels.did}
-                </h4>
+                </h5>
                 {item.did.length === 1 && item.did[0].items.length === 0 ? (
                   <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.did[0].text}</p>
                 ) : (
@@ -84,20 +86,17 @@ const impact = t(locale).impact;
                   </ul>
                 )}
               </div>
-              <div class="rounded-xl border border-[color:var(--color-glass-border)] bg-[color:var(--color-glass-bg)] p-5 sm:p-6">
-                <h4 class="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">
-                  {impact.labels.result}
-                </h4>
-                <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{item.result}</p>
-              </div>
             </div>
+            </details>
           </article>
         ))
       }
     </div>
 
-    <div class="fade-in mx-auto mt-16 max-w-6xl">
-      <h3 class="mb-8 text-center text-xl font-bold text-text-primary sm:text-2xl">{impact.timeline.title}</h3>
+    <div class="mx-auto mt-6 flex max-w-4xl flex-col gap-3">
+      <details class="apri">
+        <summary>{impact.timeline.title}</summary>
+        <div class="pt-5">
       <ol class="impact-timeline">
         {
           impact.timeline.steps.map((step) => (
@@ -109,10 +108,11 @@ const impact = t(locale).impact;
           ))
         }
       </ol>
-    </div>
-
-    <div class="fade-in mx-auto mt-16 max-w-4xl">
-      <h3 class="mb-4 text-xl font-bold text-text-primary">{impact.also.title}</h3>
+        </div>
+      </details>
+      <details class="apri">
+        <summary>{impact.also.title}</summary>
+        <div class="pt-4">
       <ul class="space-y-3">
         {
           impact.also.items.map((entry) => (
@@ -123,21 +123,17 @@ const impact = t(locale).impact;
           ))
         }
       </ul>
+        </div>
+      </details>
+      <details class="apri">
+        <summary>{impact.honest.title}</summary>
+        <p class="pt-4 text-sm leading-relaxed text-text-secondary sm:text-base">{impact.honest.text}</p>
+      </details>
     </div>
+</div>
 
-    <aside class="impact-honest fade-in mx-auto mt-16 max-w-4xl rounded-2xl p-6 sm:p-8">
-      <h3 class="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-accent-soft">{impact.honest.title}</h3>
-      <p class="text-sm leading-relaxed text-text-secondary sm:text-base">{impact.honest.text}</p>
-    </aside>
-  </div>
-</section>
 
 <style>
-  .impact-honest {
-    border: 1px solid var(--color-glass-border);
-    background: color-mix(in oklab, var(--color-bg-secondary) 72%, transparent);
-  }
-
   .impact-timeline {
     list-style: none;
     margin: 0;
@@ -166,26 +162,6 @@ const impact = t(locale).impact;
     border-radius: 999px;
     background: var(--color-bg-primary);
     border: 2px solid var(--color-accent);
-  }
-
-  @media (min-width: 1280px) {
-    .impact-timeline {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 1.25rem;
-    }
-
-    .impact-timeline__step,
-    .impact-timeline__step:last-child {
-      padding: 1.15rem 0.15rem 0 0;
-      border-left: 0;
-      border-top: 1px solid var(--color-glass-border);
-    }
-
-    .impact-timeline__step::before {
-      left: 0;
-      top: -5px;
-    }
   }
 
   @media (prefers-reduced-motion: reduce) {

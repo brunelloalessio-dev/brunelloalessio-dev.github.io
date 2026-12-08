@@ -8,7 +8,7 @@ type OrbState = {
 };
 
 const CARD_SELECTOR =
-  ".stagger-item, .about-card, .experience-card, .hero-photo, .card-surface, .card-action, .glass.hover-glow";
+  ".stagger-item, .about-card, .hero-photo, .card-surface, .card-action, .glass.hover-glow";
 
 let dispose: (() => void) | null = null;
 let booted = false;

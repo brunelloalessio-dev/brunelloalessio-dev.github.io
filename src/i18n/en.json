@@ -1,6 +1,7 @@
 {
   "nav": {
     "about": "About",
+    "garage": "{progetto}",
     "skills": "Skills",
     "experience": "Experience",
     "impact": "Impact",
@@ -16,7 +17,8 @@
       "github": "Peek at the source",
       "menu_open": "Open the menu",
       "menu_close": "Close the menu"
-    }
+    },
+    "work": "Work"
   },
   "hero": {
     "greeting": "Hi, I'm",
@@ -27,7 +29,8 @@
     "cta_secondary": "Get in Touch",
     "chat_status": "Treviso",
     "chat_delivered": "Delivered",
-    "chat_photo": "Profile photo · just sent"
+    "chat_photo": "Profile photo · just sent",
+    "teaser": "I'm building {progetto}, an AI that runs at home"
   },
   "about": {
     "title": "About",
@@ -47,15 +50,37 @@
     "groups": [
       {
         "label": "Frontend and mobile",
-        "items": ["React", "TypeScript", "Nx", "MUI", "React Hook Form", "Design system", "Tailwind CSS", "React Native", "Flutter"]
+        "items": [
+          "React",
+          "TypeScript",
+          "Nx",
+          "MUI",
+          "React Hook Form",
+          "Design system",
+          "Tailwind CSS",
+          "React Native",
+          "Flutter",
+          "Electron",
+          "PWA"
+        ]
       },
       {
         "label": "Test, AI, and backend",
-        "items": ["Playwright", "Claude Code", ".NET"]
+        "items": [
+          "Playwright",
+          "Claude Code",
+          ".NET",
+          "Ollama and local models",
+          "GitHub Actions"
+        ]
       },
       {
         "label": "At the start",
-        "items": ["ExtJS", "AngularJS", "Vue.js"]
+        "items": [
+          "ExtJS",
+          "AngularJS",
+          "Vue.js"
+        ]
       }
     ]
   },
@@ -65,7 +90,7 @@
     "bludata": {
       "company": "Bludata S.r.l.",
       "context": "Cloud ERP for specialized retail, 5000+ clients in Italy. Same company since 2015: internship, then the roles below.",
-      "location": "Paese (TV), Veneto, Italy",
+      "location": "Breda di Piave (TV), Veneto, Italy",
       "roles": [
         {
           "title": "Frontend Tech Lead",
@@ -251,24 +276,6 @@
     "external": "opens in a new tab",
     "items": [
       {
-        "title": "Lume",
-        "description": "An Italian assistant that runs on your computer, with no subscription and no account. The model stays there, through Ollama: Lume is the window, on Mac and on Windows. On the local network the same chat opens from other computers, and on a phone it installs as a PWA. Off that network the page opens and does not find the computer.",
-        "points": [
-          "Searches the web and shows the sources",
-          "Reads a photo and up to two documents, including long PDFs",
-          "Prepares a news digest, including on its own in the morning",
-          "Groups chats into projects, with instructions and things to remember",
-          "Reads answers aloud"
-        ],
-        "credit": "Chats, attachments, and projects stay on the computer. Web searches leave if you turn them on, and the whole chat leaves only if you pick an online model.",
-        "badge": "Mac and Windows",
-        "stack": "TypeScript, Electron, Ollama",
-        "href": "https://github.com/brunelloalessio-dev/local-llm-ui",
-        "link": "github.com/brunelloalessio-dev/local-llm-ui",
-        "side": false,
-        "lead": true
-      },
-      {
         "title": "claude-mods",
         "description": "Plugins for Claude Code, shipped as a marketplace. status-band sits above the prompt and shows the git branch and status, the review outcome, the model, context, effort, limits, and cost. commit-graph opens the commit graph in a panel next to the chat. TypeScript, with validated manifests and tests.",
         "credit": "status-band is derived from Alessandro Pavan’s fascia-gate.",
@@ -277,7 +284,7 @@
         "href": "https://github.com/brunelloalessio-dev/claude-mods",
         "link": "github.com/brunelloalessio-dev/claude-mods",
         "side": false,
-        "lead": false,
+        "lead": true,
         "points": []
       },
       {
@@ -434,11 +441,11 @@
     "linkedin_url": "https://www.linkedin.com/in/alessio-brunello-dev",
     "github_url": "https://github.com/brunelloalessio-dev",
     "summary_title": "Profile",
-    "summary": "Frontend Tech Lead with over 10 years at Bludata, on enterprise web and mobile products in React and TypeScript. I lead 2 frontend developers and I'm the person the product group comes to for frontend review. I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method, and I moved two legacy backends to .NET. Open to interesting opportunities and AI workshops.",
+    "summary": "Frontend Tech Lead with over 10 years at Bludata, on enterprise web and mobile products in React and TypeScript. I lead 2 frontend developers and I'm the person the product group comes to for frontend review. I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method, and I moved two legacy backends to .NET. Open to interesting opportunities and AI workshops. Outside work I build {progetto}, an open-source AI assistant that runs on a home computer.",
     "experience_title": "Experience",
     "company": "Bludata S.r.l.",
     "company_period": "December 2015 — Present",
-    "company_location": "Treviso, Italy",
+    "company_location": "Breda di Piave (TV), Italy",
     "company_intro": "Cloud ERP for specialized retail (5000+ clients in Italy). Internal path from internship and apprenticeship to Frontend Tech Lead. An ExtJS-to-React migration led before AI, then accelerated with AI.",
     "roles": [
       {
@@ -611,5 +618,41 @@
   "elevator": {
     "label": "Back to top",
     "tooltip": "I'll teleport you to the top"
+  },
+  "garage": {
+    "eyebrow": "My open project · {progetto}",
+    "title": [
+      "An intelligence that",
+      "stays at home."
+    ],
+    "intro": "It's my garage: the place where I try ideas, polish them and leave the door open for anyone to see.",
+    "columns": [
+      {
+        "title": "What it is",
+        "text": "An AI assistant that runs on your own computer. No subscription and no account, made for people who don't work in tech. It speaks Italian for now."
+      },
+      {
+        "title": "Where it's going",
+        "text": "A companion at home: more guided, useful every day, on the computer and the phone, and clear about what stays yours and what leaves."
+      },
+      {
+        "title": "How I work on it",
+        "text": "In my spare time, in small steps, together with coding agents. They write, I decide, the tests check."
+      }
+    ],
+    "star": "Leave a star on GitHub",
+    "how": "See how it's built",
+    "how_url": "https://github.com/brunelloalessio-dev/local-llm-ui/blob/main/docs/en/how-its-built.md",
+    "try": "Try it on Mac or Windows",
+    "try_url": "https://github.com/brunelloalessio-dev/local-llm-ui/releases/latest",
+    "repo_url": "https://github.com/brunelloalessio-dev/local-llm-ui"
+  },
+  "work": {
+    "title": "Work",
+    "earlier_roles": "Earlier roles, 2015–2023",
+    "case_more": "The problem and what I did"
+  },
+  "learning": {
+    "title": "Teaching and certifications"
   }
 }

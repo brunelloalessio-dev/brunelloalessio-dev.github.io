@@ -1,0 +1,134 @@
+---
+import Candela from "./Candela.astro";
+import type { Locale } from "@/i18n/utils";
+import { t } from "@/i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = t(locale);
+const garage = i18n.garage;
+const esterno = i18n.projects.external;
+const link = [
+  { href: garage.repo_url, testo: garage.star, stella: true },
+  { href: garage.how_url, testo: garage.how, stella: false },
+  { href: garage.try_url, testo: garage.try, stella: false },
+];
+---
+
+<section id="garage" class="garage" data-lanterna aria-labelledby="garage-titolo">
+  <canvas aria-hidden="true"></canvas>
+  <div class="dentro">
+    <div class="fade-in testa">
+      <Candela size={112} />
+      <p class="occhiello">{garage.eyebrow}</p>
+      <h2 id="garage-titolo">{garage.title[0]} <br />{garage.title[1]}</h2>
+      <p class="sotto">{garage.intro}</p>
+    </div>
+    <div class="stagger-grid colonne">
+      {garage.columns.map((colonna) => (
+        <div class="stagger-item">
+          <h3>{colonna.title}</h3>
+          <p>{colonna.text}</p>
+        </div>
+      ))}
+    </div>
+    <div class="fade-in azioni">
+      {link.map((l) => (
+        <a class={l.stella ? "stella" : "altra"} href={l.href} target="_blank" rel="noopener noreferrer">
+          {l.stella && <span aria-hidden="true">★</span>}
+          {l.testo}
+          {!l.stella && <span aria-hidden="true">→</span>}
+          <span class="sr-only"> ({esterno})</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .garage { position: relative; overflow: hidden; margin: 3rem 0; padding: 7rem 1.25rem; background: #0b0a08; color: #f4efe6; isolation: isolate; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;
+    -webkit-mask-image: linear-gradient(transparent, #000 90px, #000 calc(100% - 90px), transparent);
+    mask-image: linear-gradient(transparent, #000 90px, #000 calc(100% - 90px), transparent); }
+  .dentro { max-width: 62rem; margin: 0 auto; display: flex; flex-direction: column; gap: 3.5rem; }
+  .testa { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+  .occhiello { color: #e7a33a; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+  h2 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; }
+  .sotto { max-width: 34rem; color: #b8b0a2; font-size: 1.1rem; line-height: 1.6; }
+  .colonne { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .colonne > div { border-top: 1px solid rgba(231, 163, 58, 0.3); padding-top: 1.25rem; }
+  h3 { font-weight: 700; margin-bottom: 0.5rem; }
+  .colonne p { color: #b8b0a2; line-height: 1.7; }
+  .azioni { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; justify-content: center; }
+  .stella {
+    display: inline-flex; gap: 0.5rem; align-items: center; min-height: 48px; padding: 0 1.4rem;
+    border-radius: 999px; background: #f4efe6; color: #14110d; font-weight: 700;
+    transition: box-shadow 0.3s, transform 0.2s;
+  }
+  .stella:hover { box-shadow: 0 0 36px rgba(231, 163, 58, 0.55); transform: translateY(-1px); }
+  .altra { display: inline-flex; gap: 0.35rem; align-items: center; min-height: 44px; color: #d9d1c3; font-weight: 600; font-size: 0.9rem; }
+  .altra:hover { color: #f2c98a; }
+  a:focus-visible { outline: 2px solid #e7a33a; outline-offset: 3px; }
+</style>
+
+<script>
+  function lanterna() {
+    const radice = document.querySelector<HTMLElement>("[data-lanterna]");
+    const tela = radice?.querySelector("canvas");
+    const x = tela?.getContext("2d");
+    if (!radice || !tela || !x || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let W = 0, H = 0, giro = 0;
+    let meta: [number, number] | null = null;
+    let luce: [number, number] = [0, 0];
+    const faville: { x: number; y: number; v: number; r: number; vita: number }[] = [];
+    const misura = () => {
+      W = tela.width = radice.clientWidth;
+      H = tela.height = radice.clientHeight;
+      luce = [W / 2, 170];
+    };
+    const disegna = (ora: number) => {
+      const t = ora / 1000;
+      const [mx, my] = meta ?? [W / 2 + Math.sin(t * 0.7) * 90, 200 + Math.sin(t * 1.1) * 40];
+      luce = [luce[0] + (mx - luce[0]) * 0.06, luce[1] + (my - luce[1]) * 0.06];
+      x.clearRect(0, 0, W, H);
+      const raggio = 330 * (1 + 0.04 * Math.sin(t * 9) + 0.025 * Math.sin(t * 23));
+      const g = x.createRadialGradient(luce[0], luce[1], 0, luce[0], luce[1], raggio);
+      g.addColorStop(0, "rgba(231,163,58,0.22)");
+      g.addColorStop(1, "rgba(231,163,58,0)");
+      x.fillStyle = g;
+      x.fillRect(0, 0, W, H);
+      if (faville.length < 60 && Math.random() < 0.25) {
+        faville.push({ x: Math.random() * W, y: H, v: 0.4 + Math.random() * 0.7, r: 0.6 + Math.random() * 1.5, vita: 1 });
+      }
+      for (let i = faville.length - 1; i >= 0; i--) {
+        const f = faville[i];
+        f.y -= f.v;
+        f.x += Math.sin(t + f.y / 40) * 0.2;
+        f.vita -= 0.0022;
+        if (f.vita <= 0) { faville.splice(i, 1); continue; }
+        x.globalAlpha = f.vita;
+        x.fillStyle = "#f2c98a";
+        x.beginPath();
+        x.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        x.fill();
+        x.globalAlpha = 1;
+      }
+      giro = requestAnimationFrame(disegna);
+    };
+    misura();
+    new ResizeObserver(misura).observe(radice);
+    new IntersectionObserver(([voce]) => {
+      cancelAnimationFrame(giro);
+      if (voce.isIntersecting) giro = requestAnimationFrame(disegna);
+    }).observe(radice);
+    radice.addEventListener("pointermove", (e) => {
+      const base = radice.getBoundingClientRect();
+      meta = [e.clientX - base.left, e.clientY - base.top];
+    }, { passive: true });
+    radice.addEventListener("pointerleave", () => (meta = null));
+  }
+  document.addEventListener("astro:page-load", lanterna);
+</script>
