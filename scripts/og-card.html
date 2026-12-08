@@ -3,12 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <title>OG Card 1200×630</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="../node_modules/@fontsource-variable/manrope/wght.css" />
     <style>
       * {
         box-sizing: border-box;
@@ -21,7 +16,7 @@
         height: 630px;
         overflow: hidden;
         background: #09090b;
-        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+        font-family: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
         color: #fafafa;
         -webkit-font-smoothing: antialiased;
       }
@@ -103,10 +98,25 @@
         font-size: 18px;
         font-weight: 700;
         letter-spacing: -0.03em;
-        min-width: 64px;
+        min-width: 96px;
       }
+      .fioca {
+        margin-top: 24px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        align-self: flex-start;
+        padding: 12px 20px 12px 14px;
+        border: 1px solid rgba(231, 163, 58, 0.4);
+        border-radius: 16px;
+        background: radial-gradient(circle at 8% 50%, rgba(231, 163, 58, 0.22), transparent 55%), #0b0a08;
+        color: #f4efe6;
+        font-size: 17px;
+      }
+      .fioca svg { width: 40px; height: 40px; }
+      .fioca b { display: block; color: #e7a33a; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; }
       .url {
-        margin-top: 32px;
+        margin-top: 24px;
         font-size: 15px;
         color: #71717a;
       }
@@ -121,14 +131,20 @@
         <div class="eyebrow">Portfolio · Bludata</div>
         <h1>Alessio<br />Brunello</h1>
         <p class="role">
-          Frontend Tech Lead
-          <span>AI-augmented delivery</span>
+          Tech Lead
+          <span>Frontend e AI per lo sviluppo</span>
         </p>
         <ul>
           <li><b>10+</b> anni su prodotti web e mobile</li>
-          <li><b>~80%</b> del frontend, design system</li>
-          <li><b>2×</b> delivery, qualità tenuta alta</li>
+          <li><b>64 · 9 · 8</b> skill, agent e hook nel monorepo</li>
         </ul>
+        <div class="fioca">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path fill="#f4efe6" stroke="#e7a33a" stroke-width="2" d="M32 7.7 44.5 32a14.1 14.1 0 1 1-25 0Z" />
+            <ellipse cx="32" cy="40.3" rx="4.6" ry="7" fill="#e7a33a" />
+          </svg>
+          <div><b>Fioca</b>Un'AI che resta a casa tua</div>
+        </div>
         <div class="url">brunelloalessio-dev.github.io</div>
       </div>
     </div>

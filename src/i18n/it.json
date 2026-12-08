@@ -23,25 +23,23 @@
   "hero": {
     "greeting": "Ciao, sono",
     "name": "Alessio Brunello",
-    "role": "Frontend Tech Lead · AI-augmented delivery",
-    "tagline": "Frontend enterprise in React e TypeScript, e un metodo per usare l'AI in team senza perdere il controllo su qualità e sicurezza.",
+    "role": "Tech Lead · Frontend e AI per lo sviluppo",
+    "tagline": "Costruisco frontend enterprise in React e TypeScript e aiuto il team a usare l'AI senza perdere qualità e sicurezza.",
     "cta_primary": "Scopri di più",
     "cta_secondary": "Contattami",
-    "chat_status": "Treviso",
-    "chat_delivered": "Inviato",
-    "chat_photo": "Foto profilo · appena inviata",
-    "teaser": "Sto costruendo {progetto}, un'AI che gira a casa tua"
+    "teaser": "Un'AI che resta a casa tua",
+    "facts": [{"value": "10+", "label": "anni su prodotti web e mobile"}, {"value": "64 · 9 · 8", "label": "skill, agent e hook nel monorepo"}]
   },
   "about": {
     "title": "Chi sono",
-    "description": "Sono un Frontend Tech Lead con oltre 10 anni su prodotti web e mobile enterprise. Guido 2 sviluppatori frontend e faccio da riferimento per le review frontend del gruppo di prodotto: quasi tutto il frontend passa da me, come autore o come revisore.",
-    "description2": "Lavoro in React e TypeScript su un monorepo con design system. Ho portato due backend legacy a .NET. Seguo l'AI da vicino, e nel team entra solo quello che regge alla prova dei dati.",
+    "description": "Sono un Tech Lead con oltre 10 anni su prodotti web e mobile enterprise. Il mio terreno è il frontend, e da lì mi muovo dove serve: strumenti AI per il team, backend, app mobile.",
+    "description2": "Prima di cambiare qualcosa misuro, le regole che contano diventano controlli automatici e l'ultima parola resta a una persona. Seguo l'AI da vicino, e nel team entra solo quello che regge alla prova dei dati.",
     "description3": "Aperto a networking, opportunità interessanti e workshop sull'AI.",
     "stats": {
       "years": "10+",
       "years_label": "Anni di Esperienza",
       "role": "Tech Lead",
-      "role_label": "Frontend · AI-augmented delivery"
+      "role_label": "Frontend e AI per lo sviluppo"
     }
   },
   "skills": {
@@ -206,7 +204,7 @@
             "items": []
           },
           {
-            "text": "Poto: le skill mai usate escono, le descrizioni si accorciano.",
+            "text": "Faccio pulizia: le skill mai usate escono, le descrizioni si accorciano.",
             "items": []
           },
           {
@@ -327,7 +325,7 @@
   },
   "teaching": {
     "title": "Divulgazione",
-    "subtitle": "Seguo l'AI da vicino e quello che regge alla prova lo trasformo in pratiche che il team usa davvero.",
+    "subtitle": "Quello che provo e regge alla prova diventa una pratica che il team usa davvero.",
     "tracks": [
       {
         "level": "Interno · ogni fine sprint",
@@ -396,8 +394,8 @@
     "subtitle": "Aperto a networking, opportunità di lavoro e workshop sull'AI",
     "email": {
       "label": "Email",
-      "value": "orecchia.mobiletto.0h@icloud.com",
-      "display": "Indirizzo privato",
+      "value": "brunelloalessio@gmail.com",
+      "display": "brunelloalessio@gmail.com",
       "cta": "Scrivimi"
     },
     "linkedin": {
@@ -424,24 +422,24 @@
       "cta": "Condividi",
       "copied": "✓ Link copiato!",
       "title": "Alessio Brunello — Portfolio",
-      "text": "Dai un’occhiata al portfolio di Alessio Brunello, Frontend Tech Lead · AI-augmented delivery."
+      "text": "Dai un’occhiata al portfolio di Alessio Brunello, Tech Lead · Frontend e AI per lo sviluppo."
     }
   },
   "cv": {
     "meta_title": "Curriculum — Alessio Brunello",
-    "meta_description": "Curriculum di Alessio Brunello, Frontend Tech Lead · AI-augmented delivery. Frontend enterprise in React e TypeScript, e un metodo per usare l'AI in team senza perdere il controllo su qualità e sicurezza.",
+    "meta_description": "Curriculum di Alessio Brunello, Tech Lead · Frontend e AI per lo sviluppo. Costruisco frontend enterprise in React e TypeScript e aiuto il team a usare l'AI senza perdere qualità e sicurezza.",
     "back": "Torna al portfolio",
     "print": "Stampa / Salva PDF",
     "lang_switch": "EN",
-    "role": "Frontend Tech Lead · AI-augmented delivery",
+    "role": "Tech Lead · Frontend e AI per lo sviluppo",
     "location": "Treviso, Italia",
     "portfolio_label": "Portfolio",
     "portfolio_url": "https://brunelloalessio-dev.github.io/it/",
-    "email": "orecchia.mobiletto.0h@icloud.com",
+    "email": "brunelloalessio@gmail.com",
     "linkedin_url": "https://www.linkedin.com/in/alessio-brunello-dev",
     "github_url": "https://github.com/brunelloalessio-dev",
     "summary_title": "Profilo",
-    "summary": "Frontend Tech Lead con oltre 10 anni in Bludata, su prodotti web e mobile enterprise in React e TypeScript. Guido 2 sviluppatori frontend e faccio da riferimento per le review frontend del gruppo di prodotto. Ho progettato l'ecosistema AI del monorepo (skill, agent di review, hook) e l'ho reso il metodo quotidiano del team, e ho portato due backend legacy a .NET. Aperto a opportunità interessanti e workshop sull'AI. Fuori dall'azienda sviluppo {progetto}, un assistente AI open source che gira sul computer di casa.",
+    "summary": "Tech Lead con oltre 10 anni in Bludata, su prodotti web e mobile enterprise in React e TypeScript. Guido 2 sviluppatori frontend e faccio da riferimento per le review frontend del gruppo di prodotto. Ho progettato l'ecosistema AI del monorepo (skill, agent di review, hook) e l'ho reso il metodo quotidiano del team, e ho portato due backend legacy a .NET. Aperto a opportunità interessanti e workshop sull'AI. Fuori dall'azienda sviluppo {progetto}, un assistente AI open source che gira sul computer di casa.",
     "experience_title": "Esperienza",
     "company": "Bludata S.r.l.",
     "company_period": "Dicembre 2015 — Presente",
@@ -574,7 +572,7 @@
     "meta_title": "Privacy — Alessio Brunello",
     "meta_description": "Come questo portfolio tratta i dati di chi lo visita: niente analytics, niente cookie di profilazione, hosting su GitHub Pages.",
     "title": "Privacy",
-    "updated": "Aggiornata il 24 novembre 2026",
+    "updated": "Aggiornata l’8 dicembre 2026",
     "sections": [
       {
         "heading": "In breve",
@@ -598,13 +596,13 @@
       {
         "heading": "Sul tuo dispositivo",
         "paragraphs": [
-          "Il tema chiaro o scuro resta in localStorage. Un valore in sessionStorage ricorda se l’introduzione animata è già stata mostrata in questa scheda. Non escono dal browser e non ti identificano. Li cancelli dalle impostazioni del sito nel browser."
+          "Il tema chiaro o scuro resta in localStorage. Non esce dal browser e non ti identifica. Lo cancelli dalle impostazioni del sito nel browser."
         ]
       },
       {
         "heading": "Se mi scrivi",
         "paragraphs": [
-          "Non c’è un modulo. Il messaggio parte dal tuo programma di posta verso la mia casella iCloud. Lo uso solo per risponderti, non lo cedo e non lo metto in una newsletter. Lo tengo finché la conversazione serve, poi lo cancello se me lo chiedi."
+          "Non c’è un modulo. Il messaggio parte dal tuo programma di posta verso la mia casella Gmail. Lo uso solo per risponderti, non lo cedo e non lo metto in una newsletter. Lo tengo finché la conversazione serve, poi lo cancello se me lo chiedi."
         ]
       },
       {

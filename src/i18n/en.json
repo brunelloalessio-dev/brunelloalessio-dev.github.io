@@ -23,25 +23,23 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Alessio Brunello",
-    "role": "Frontend Tech Lead · AI-augmented delivery",
-    "tagline": "Enterprise frontend in React and TypeScript, and a method for using AI in a team without losing control of quality and security.",
+    "role": "Tech Lead · Frontend and AI for development",
+    "tagline": "I build enterprise frontend in React and TypeScript and help the team use AI without losing quality or security.",
     "cta_primary": "Learn More",
     "cta_secondary": "Get in Touch",
-    "chat_status": "Treviso",
-    "chat_delivered": "Delivered",
-    "chat_photo": "Profile photo · just sent",
-    "teaser": "I'm building {progetto}, an AI that runs at home"
+    "teaser": "An AI that stays in your home",
+    "facts": [{"value": "10+", "label": "years on web and mobile products"}, {"value": "64 · 9 · 8", "label": "skills, agents and hooks in the monorepo"}]
   },
   "about": {
     "title": "About",
-    "description": "I'm a Frontend Tech Lead with over 10 years on enterprise web and mobile products. I lead 2 frontend developers and I'm the person the product group comes to for frontend review: nearly all of the frontend goes through me, as the author or as the reviewer.",
-    "description2": "I work in React and TypeScript on a monorepo with a design system. I've taken two legacy backends to .NET. I follow AI closely, and only what holds up when we look at the data gets into the team.",
+    "description": "I'm a Tech Lead with over 10 years on enterprise web and mobile products. Frontend is my home ground, and from there I go where I'm needed: AI tooling for the team, backend, mobile apps.",
+    "description2": "I measure before I change something, the rules that matter become automated checks, and a person has the final word. I follow AI closely, and only what holds up against real data makes it into the team.",
     "description3": "Open to networking, interesting opportunities, and AI workshops.",
     "stats": {
       "years": "10+",
       "years_label": "Years of Experience",
       "role": "Tech Lead",
-      "role_label": "Frontend · AI-augmented delivery"
+      "role_label": "Frontend and AI for development"
     }
   },
   "skills": {
@@ -327,7 +325,7 @@
   },
   "teaching": {
     "title": "Sharing",
-    "subtitle": "I follow AI closely, and what holds up when I test it becomes a practice the team actually uses.",
+    "subtitle": "What I try and holds up when tested becomes a practice the team actually uses.",
     "tracks": [
       {
         "level": "Internal · end of every sprint",
@@ -396,8 +394,8 @@
     "subtitle": "Open to networking, job opportunities, and AI workshops",
     "email": {
       "label": "Email",
-      "value": "orecchia.mobiletto.0h@icloud.com",
-      "display": "Private address",
+      "value": "brunelloalessio@gmail.com",
+      "display": "brunelloalessio@gmail.com",
       "cta": "Email me"
     },
     "linkedin": {
@@ -424,24 +422,24 @@
       "cta": "Share",
       "copied": "✓ Link copied!",
       "title": "Alessio Brunello — Portfolio",
-      "text": "Check out Alessio Brunello’s portfolio — Frontend Tech Lead · AI-augmented delivery."
+      "text": "Check out Alessio Brunello’s portfolio — Tech Lead · Frontend and AI for development."
     }
   },
   "cv": {
     "meta_title": "Resume — Alessio Brunello",
-    "meta_description": "Resume of Alessio Brunello, Frontend Tech Lead · AI-augmented delivery. Enterprise frontend in React and TypeScript, and a method for using AI in a team without losing control of quality and security.",
+    "meta_description": "Resume of Alessio Brunello, Tech Lead · Frontend and AI for development. I build enterprise frontend in React and TypeScript and help the team use AI without losing quality or security.",
     "back": "Back to portfolio",
     "print": "Print / Save PDF",
     "lang_switch": "IT",
-    "role": "Frontend Tech Lead · AI-augmented delivery",
+    "role": "Tech Lead · Frontend and AI for development",
     "location": "Treviso, Italy",
     "portfolio_label": "Portfolio",
     "portfolio_url": "https://brunelloalessio-dev.github.io/en/",
-    "email": "orecchia.mobiletto.0h@icloud.com",
+    "email": "brunelloalessio@gmail.com",
     "linkedin_url": "https://www.linkedin.com/in/alessio-brunello-dev",
     "github_url": "https://github.com/brunelloalessio-dev",
     "summary_title": "Profile",
-    "summary": "Frontend Tech Lead with over 10 years at Bludata, on enterprise web and mobile products in React and TypeScript. I lead 2 frontend developers and I'm the person the product group comes to for frontend review. I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method, and I moved two legacy backends to .NET. Open to interesting opportunities and AI workshops. Outside work I build {progetto}, an open-source AI assistant that runs on a home computer.",
+    "summary": "Tech Lead with over 10 years at Bludata, on enterprise web and mobile products in React and TypeScript. I lead 2 frontend developers and I'm the person the product group comes to for frontend review. I designed the monorepo's AI ecosystem (skills, review agents, hooks) and made it the team's everyday method, and I moved two legacy backends to .NET. Open to interesting opportunities and AI workshops. Outside work I build {progetto}, an open-source AI assistant that runs on a home computer.",
     "experience_title": "Experience",
     "company": "Bludata S.r.l.",
     "company_period": "December 2015 — Present",
@@ -574,7 +572,7 @@
     "meta_title": "Privacy — Alessio Brunello",
     "meta_description": "How this portfolio handles visitor data: no analytics, no profiling cookies, hosted on GitHub Pages.",
     "title": "Privacy",
-    "updated": "Updated 24 November 2026",
+    "updated": "Updated 8 December 2026",
     "sections": [
       {
         "heading": "In short",
@@ -598,13 +596,13 @@
       {
         "heading": "On your device",
         "paragraphs": [
-          "Light or dark theme is stored in localStorage. A sessionStorage flag remembers whether the intro animation already played in this tab. They stay in the browser and don’t identify you. You can clear them from the browser’s site settings."
+          "Light or dark theme is stored in localStorage. It stays in the browser and doesn’t identify you. You can clear it from the browser’s site settings."
         ]
       },
       {
         "heading": "If you email me",
         "paragraphs": [
-          "There is no form. The message goes from your mail app to my iCloud inbox. I use it only to reply. I don’t pass it on and I don’t add you to a newsletter. I keep it while the conversation is relevant, and I delete it if you ask."
+          "There is no form. The message goes from your mail app to my Gmail inbox. I use it only to reply. I don’t pass it on and I don’t add you to a newsletter. I keep it while the conversation is relevant, and I delete it if you ask."
         ]
       },
       {

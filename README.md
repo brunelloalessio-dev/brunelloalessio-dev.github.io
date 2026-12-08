@@ -1,176 +1,79 @@
-<div align="center">
+# Alessio Brunello — Portfolio
 
-# 🌐 brunelloalessio-dev.github.io
+**Tech Lead · Frontend e AI per lo sviluppo**
 
-### Alessio Brunello — Frontend Tech Lead
+[Sito](https://brunelloalessio-dev.github.io) · [Italiano](https://brunelloalessio-dev.github.io/it/) · [English](https://brunelloalessio-dev.github.io/en/)
 
-**Portfolio personale** | **Bilingue IT/EN** | **Web3 Aesthetic**
+[![Build site](https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io/actions/workflows/deploy.yml)
 
-[![Deploy to GitHub Pages](https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io/actions/workflows/deploy.yml)
-[![Astro](https://img.shields.io/badge/Astro-v7-BC52EE?logo=astro&logoColor=white)](https://astro.build)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Codice MIT](https://img.shields.io/badge/codice-MIT-16a34a)](LICENSE)
+![Anteprima del portfolio](public/og-image.jpg)
 
-[**🔗 Live →**](https://brunelloalessio-dev.github.io) · [**🇮🇹 Italiano**](https://brunelloalessio-dev.github.io/it/) · [**🇬🇧 English**](https://brunelloalessio-dev.github.io/en/)
+## Cosa c'è nel sito
 
-</div>
+- Profilo, competenze, esperienza e casi concreti sul lavoro con l'AI in team
+- [Fioca](https://github.com/brunelloalessio-dev/local-llm-ui), il mio assistente AI open source che gira sul computer di casa
+- Progetti pubblici, divulgazione e certificazioni
+- CV in italiano e inglese, stampabile in PDF
+- Pagina privacy: niente analytics né cookie di profilazione
 
----
+## Com'è fatto
 
-## ✨ Overview
+| | |
+| --- | --- |
+| Framework | [Astro](https://astro.build), sito statico |
+| Stile | [Tailwind CSS](https://tailwindcss.com), tema chiaro e scuro |
+| Animazioni | [GSAP](https://gsap.com) e ScrollTrigger |
+| Linguaggio | TypeScript |
+| Font | Manrope, servito dallo stesso dominio |
+| Hosting | GitHub Pages |
 
-Portfolio personale di **Alessio Brunello**, Frontend Tech Lead con 10+ anni di esperienza nello sviluppo di applicazioni web e mobile enterprise. Il sito presenta un'estetica moderna ispirata al mondo Web3, con glassmorphism, backdrop animato e animazioni scroll.
+## In locale
 
-### Caratteristiche principali
-
-- 🌍 **Bilingue** — Italiano e Inglese con switch lingua nel navbar
-- 🎨 **Web3 Aesthetic** — Dark/Light mode, glassmorphism, B/W monochrome palette
-- ✨ **Backdrop animato** — Orbs e griglia parallax theme-aware
-- 🌓 **Dark/Light mode** — Toggle nel navbar con persistenza localStorage
-- 🎬 **Animazioni scroll** — Fade-in, stagger e parallax con GSAP + ScrollTrigger
-- 💬 **Hero chat** — Intro typewriter progressive-enhancement (contenuto già nel HTML)
-- 📱 **Fully responsive** — Desktop, tablet e mobile con design mobile-first
-- ⚡ **Performance** — Zero JS di default (Astro Islands), GSAP solo dove serve
-- 🔍 **SEO ottimizzato** — Meta tags, Open Graph, sitemap, robots.txt, hreflang + x-default
-- 🚀 **Deploy automatico** — GitHub Actions su ogni push a `main`
-
----
-
-## 🛠️ Tech Stack
-
-| Categoria         | Tecnologia                                                             |
-| ----------------- | ---------------------------------------------------------------------- |
-| **Framework**     | [Astro v7](https://astro.build) — Static Site Generation               |
-| **Styling**       | [Tailwind CSS v4](https://tailwindcss.com) — Utility-first CSS         |
-| **Animazioni**    | [GSAP](https://gsap.com) + ScrollTrigger — Scroll / hero animations    |
-| **Linguaggio**    | [TypeScript](https://www.typescriptlang.org) — Strict mode             |
-| **Deploy**        | [GitHub Pages](https://pages.github.com) + GitHub Actions              |
-
----
-
-## 📁 Struttura progetto
-
-```
-├── .github/
-│   └── workflows/
-│       └── deploy.yml              # CI/CD: build & deploy to GH Pages
-├── public/
-│   ├── favicon.svg                 # Favicon SVG con logo "AB"
-│   ├── photo.jpg                   # Foto profilo
-│   ├── og-image.jpg                # Open Graph preview
-│   └── robots.txt                  # SEO robots
-├── src/
-│   ├── components/
-│   │   ├── Navbar.astro            # Navbar sticky glassmorphism + hamburger mobile
-│   │   ├── Hero.astro              # Hero section fullscreen (chat + foto)
-│   │   ├── About.astro             # Chi sono + stats
-│   │   ├── Skills.astro            # Tech stack grid con icone devicon
-│   │   ├── Experience.astro        # Timeline esperienza lavorativa
-│   │   ├── Teaching.astro          # Formazione & sharing AI
-│   │   ├── Certifications.astro    # Grid certificazioni
-│   │   ├── Beyond.astro            # Oltre al codice
-│   │   ├── Contact.astro           # Card contatti (email, LinkedIn, GitHub)
-│   │   ├── Footer.astro            # Footer con links social
-│   │   ├── SiteBackdrop.astro      # Backdrop orbs + griglia
-│   │   └── BackToTop.astro         # Elevator back-to-top
-│   ├── i18n/
-│   │   ├── it.json                 # Testi italiani
-│   │   ├── en.json                 # Testi inglesi
-│   │   └── utils.ts                # Helper i18n (locale detection, translations)
-│   ├── layouts/
-│   │   └── Layout.astro            # Layout base (<head>, fonts, meta SEO/OG)
-│   ├── pages/
-│   │   ├── index.astro             # Root redirect immediato → /it/
-│   │   ├── it/index.astro          # Pagina italiana
-│   │   └── en/index.astro          # Pagina inglese
-│   ├── scripts/                    # GSAP motion modules
-│   └── styles/
-│       └── global.css              # Tailwind directives + glassmorphism + glow utilities
-├── docs/                           # Build output (GitHub Pages)
-├── astro.config.mjs                # Astro config (i18n, sitemap, Tailwind, outDir: docs)
-├── tsconfig.json                   # TypeScript strict + path aliases
-└── package.json
-```
-
----
-
-## 🚀 Setup locale
-
-### Prerequisiti
-
-- [Node.js](https://nodejs.org) v20+
-- [npm](https://www.npmjs.com/) v9+
-
-### Installazione
+Serve Node.js 22.23.4 o successivo.
 
 ```bash
-# Clona il repository
-git clone https://github.com/brunelloalessio-dev/brunelloalessio-dev.github.io.git
-cd brunelloalessio-dev.github.io
+npm ci
+```
 
-# Installa le dipendenze
-npm install
-
-# Avvia il dev server
+```bash
 npm run dev
 ```
 
-### Comandi disponibili
+Il sito risponde su `http://localhost:4321`.
 
-| Comando           | Descrizione                          |
-| ----------------- | ------------------------------------ |
-| `npm run dev`     | Avvia dev server su `localhost:4321` |
-| `npm run build`   | Build di produzione in `./docs/`     |
-| `npm run preview` | Preview della build di produzione    |
+## Struttura
 
----
+```
+src/
+  components/   sezioni della pagina
+  i18n/         testi in italiano (it.json) e inglese (en.json)
+  layouts/      <head>, SEO e Open Graph
+  pages/        home, CV e privacy per ogni lingua
+  scripts/      animazioni e interazioni
+  styles/       stili globali
+public/         immagini, icone e licenze
+scripts/        sorgente dell'immagine di anteprima (og-card.html)
+docs/           sito generato, pubblicato da GitHub Pages
+```
 
-## 🚢 Deploy
+I testi si modificano in `src/i18n/`. Il nome del progetto personale è in `src/i18n/utils.ts`.
 
-GitHub Pages pubblica la cartella **`docs/`** dal branch `main` (deploy nativo `pages-build-deployment`).
+## Pubblicazione
 
-Prima di pushare su `main`, rigenera l’output statico:
+GitHub Pages pubblica la cartella `docs/` del branch `main`. Dopo una modifica:
 
 ```bash
 npm run build
-git add docs
-git commit -m "Rebuild docs"
 ```
 
-Il workflow [Build site](.github/workflows/deploy.yml) verifica solo che `npm run build` passi (non pubblica Pages: quello lo fa già il deploy dalla cartella `docs/`).
+poi si fa il commit anche di `docs/` e il push. Il workflow `Build site` controlla soltanto che la build riesca.
 
----
+## Contatti
 
-## 👤 Chi sono
+[brunelloalessio@gmail.com](mailto:brunelloalessio@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alessio-brunello-dev) · [GitHub](https://github.com/brunelloalessio-dev)
 
-**Alessio Brunello** — Frontend Tech Lead presso Bludata S.r.l. con 10+ anni di esperienza.
-
-- 🏗️ Architettura frontend enterprise con React e TypeScript
-- 👥 Lead di un team frontend su progetti web e mobile
-- 🤖 AI-augmented development con Cursor, Claude Code, Grok e workflow agentici
-- 📱 App mobile cross-platform con React Native e Flutter
-- 🎯 Piattaforma cloud-based per il settore retail specializzato, in Bludata — azienda leader in Italia
-
-### Contatti
-
-- 📧 orecchia.mobiletto.0h@icloud.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/alessio-brunello-dev)
-- 🐙 [GitHub](https://github.com/brunelloalessio-dev)
-
----
-
-## 📄 Licenza
-
-Il sito è un portfolio personale, non una libreria.
+## Licenza
 
 - **Contenuti** (testi, CV, immagini, biografia): © Alessio Brunello, tutti i diritti riservati.
-- **Codice sorgente** (Astro, componenti, stili, script, configurazione): [MIT](LICENSE).
-
-Inter è sotto SIL Open Font License 1.1. Le icone Devicon sono MIT. I testi sono in `public/licenses/`.
-
----
-
-<div align="center">
-  <sub>Realizzato con ❤️ usando Astro, Tailwind CSS e GSAP</sub>
-</div>
+- **Codice sorgente:** [MIT](LICENSE).
+- **Terze parti:** Manrope (SIL Open Font License 1.1) e icone Devicon (MIT), con i testi in `public/licenses/`.

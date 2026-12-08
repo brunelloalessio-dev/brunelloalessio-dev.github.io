@@ -1,1 +1,0 @@
-import{t as e}from"./boot-home.DWoC6tAD.js";e();

@@ -47,20 +47,6 @@ export function initScrollMotion() {
       });
     });
 
-    gsap.utils.toArray<HTMLElement>("[data-parallax-hero]").forEach((el) => {
-      const speed = Number.parseFloat(el.dataset.parallaxHero || "0.1");
-      gsap.to(el, {
-        y: speed * 70,
-        ease: "none",
-        force3D: promote,
-        scrollTrigger: {
-          trigger: "#hero",
-          start: "top top",
-          end: "bottom top",
-          scrub: 1.1,
-        },
-      });
-    });
   }
 
   // Lighter reveals — less travel, fewer paint spikes while scrolling

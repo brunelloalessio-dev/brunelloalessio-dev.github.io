@@ -1,6 +1,5 @@
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { initBackToTop, teardownBackToTop } from "@/scripts/back-to-top";
-import { initHeroChat } from "@/scripts/hero-chat";
 import { initScrollMotion } from "@/scripts/scroll-motion";
 
 let booted = false;
@@ -13,7 +12,6 @@ function runHomeBoot() {
     return;
   }
   initScrollMotion();
-  initHeroChat();
   initBackToTop();
 }
 

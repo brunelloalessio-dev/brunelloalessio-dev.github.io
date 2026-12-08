@@ -384,49 +384,6 @@ body {
   transform: translateY(20px);
 }
 
-.hero-photo-float {
-  will-change: transform;
-  transform-origin: center center;
-}
-
-.hero-photo-frame {
-  will-change: transform;
-}
-
-.chat-caret {
-  animation: blink 1s step-end infinite;
-}
-
-.chat-dot {
-  display: inline-block;
-  width: 0.4rem;
-  height: 0.4rem;
-  border-radius: 9999px;
-  background: var(--color-text-secondary);
-  animation: chat-dot-bounce 1.1s ease-in-out infinite;
-}
-
-.chat-dot:nth-child(2) {
-  animation-delay: 0.15s;
-}
-
-.chat-dot:nth-child(3) {
-  animation-delay: 0.3s;
-}
-
-@keyframes chat-dot-bounce {
-  0%,
-  80%,
-  100% {
-    transform: translateY(0);
-    opacity: 0.45;
-  }
-  40% {
-    transform: translateY(-3px);
-    opacity: 1;
-  }
-}
-
 /* Living grid — sparse, soft, cursor-reactive */
 .site-grid {
   --grid-x: 50%;
@@ -539,31 +496,6 @@ html.light .site-orb--amber .site-orb__core {
   background: radial-gradient(circle at center, rgba(234, 88, 12, 0.42) 0%, rgba(234, 88, 12, 0) 72%);
 }
 
-/* Soft neon aura behind hero photo */
-.hero-photo-aura {
-  background: conic-gradient(
-    from 140deg,
-    rgba(56, 189, 248, 0.45),
-    rgba(217, 70, 239, 0.35),
-    rgba(96, 165, 250, 0.4),
-    rgba(251, 146, 60, 0.3),
-    rgba(56, 189, 248, 0.45)
-  );
-  filter: blur(28px);
-  opacity: 0.72;
-  animation: hero-aura-spin 22s linear infinite;
-}
-
-html.light .hero-photo-aura {
-  opacity: 0.38;
-  filter: blur(34px);
-}
-
-@keyframes hero-aura-spin {
-  from { transform: rotate(0deg) scale(1); }
-  to { transform: rotate(360deg) scale(1); }
-}
-
 /*
   Same neon glass, smaller rasters on iPhone/iPad. Full-size blur + blend +
   a backdrop sample per card is what makes Safari kill the tab while the
@@ -590,20 +522,6 @@ html.fx-lite.light .site-orb__core {
   filter: blur(14px);
 }
 
-html.fx-lite .hero-photo-aura,
-html.fx-lite.light .hero-photo-aura {
-  filter: blur(16px);
-}
-
-html.fx-lite .hero-photo-halo {
-  filter: blur(20px);
-}
-
-html.fx-lite .hero-photo-float,
-html.fx-lite .hero-photo-frame {
-  will-change: transform;
-}
-
 html.fx-lite .glass {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -621,10 +539,6 @@ html.fx-lite .skill-chip.glass {
   background: color-mix(in oklab, var(--color-bg-card) 88%, transparent);
 }
 
-html.is-scrolling .hero-photo-aura {
-  animation-play-state: paused;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .fade-in,
   .stagger-item,
@@ -638,41 +552,10 @@ html.is-scrolling .hero-photo-aura {
     transform: none !important;
   }
 
-  .hero-photo-aura {
-    animation: none;
-  }
-
-  .hero-photo-float,
-  .hero-photo-frame {
-    will-change: auto;
-  }
-
-  .chat-dot,
-  .chat-caret {
-    animation: none;
-  }
-
   .site-grid {
     mask-image: radial-gradient(ellipse 70% 55% at 50% 40%, #000 15%, transparent 80%);
     -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 40%, #000 15%, transparent 80%);
   }
-}
-
-/* First-visit hero intro: hide until GSAP starts (content still in HTML for SEO) */
-html.hero-chat-pending [data-chat-header],
-html.hero-chat-pending [data-chat-text],
-html.hero-chat-pending [data-chat-photo],
-html.hero-chat-pending [data-chat-followup],
-html.hero-chat-pending [data-chat-scroll],
-html.hero-chat-pending [data-chat-sent],
-html.hero-chat-pending [data-chat-tagline] {
-  opacity: 0;
-}
-
-html.hero-chat-pending [data-chat-line],
-html.hero-chat-pending [data-chat-tagline],
-html.hero-chat-pending [data-chat-sent] {
-  visibility: hidden;
 }
 
 @media (scripting: none) {
@@ -682,28 +565,6 @@ html.hero-chat-pending [data-chat-sent] {
     opacity: 1;
     transform: none;
   }
-
-  html.hero-chat-pending [data-chat-header],
-  html.hero-chat-pending [data-chat-text],
-  html.hero-chat-pending [data-chat-photo],
-  html.hero-chat-pending [data-chat-followup],
-  html.hero-chat-pending [data-chat-scroll],
-  html.hero-chat-pending [data-chat-sent],
-  html.hero-chat-pending [data-chat-tagline],
-  html.hero-chat-pending [data-chat-line] {
-    opacity: 1 !important;
-    visibility: visible !important;
-  }
-
-  [data-chat-typing],
-  [data-chat-caret] {
-    display: none !important;
-  }
-}
-
-@keyframes blink {
-  0%, 50% { opacity: 1; }
-  51%, 100% { opacity: 0; }
 }
 
 /* Scrollbar */
