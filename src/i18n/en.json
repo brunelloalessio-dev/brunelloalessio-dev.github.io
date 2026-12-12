@@ -626,7 +626,13 @@
     "intro": "It's my garage: the place where I try ideas, polish them and leave the door open for anyone to see.",
     "shots": {
       "computer": "Fioca on a computer: chats on the left, the candle of a new chat in the middle",
-      "phone": "Fioca on a phone, with a chat about how a lighthouse works"
+      "phone": "Fioca on a phone, in the light theme, with a chat about how a lighthouse works"
+    },
+    "name": {
+      "title": "Why “Fioca”?",
+      "motto": "A dim light beats the dark.",
+      "text": "In Italian, “fioca” means faint: the light of a distant candle, a voice you can barely hear (say FYOH-kah). It’s an honest name: a model running on your own computer is weaker than the big online ones, and doesn’t pretend otherwise. But it’s always there: free, unlimited, and still on when the network drops.",
+      "wink": "If local models ever grow strong enough, it might one day be called Ardente, “burning”."
     },
     "columns": [
       {

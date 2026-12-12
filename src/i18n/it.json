@@ -626,7 +626,13 @@
     "intro": "È il mio garage: il posto dove provo le idee, le rifinisco e le lascio vedere a tutti.",
     "shots": {
       "computer": "Fioca sul computer: le chat a sinistra, la candela di una chat nuova al centro",
-      "phone": "Fioca sul telefono, con una chat su come funziona un faro"
+      "phone": "Fioca sul telefono, con il tema chiaro e una chat su come funziona un faro"
+    },
+    "name": {
+      "title": "Perché «Fioca»",
+      "motto": "Una luce fioca è meglio del buio.",
+      "text": "In italiano «fioca» vuol dire debole: la luce di una candela lontana, una voce che si sente appena. È un nome onesto: un modello che gira sul tuo computer è più debole dei grandi modelli online, e non finge il contrario. Ma è sempre lì: non costa niente, non ha limiti, non si spegne se cade la rete.",
+      "wink": "Un giorno, se i modelli locali cresceranno abbastanza, potrà chiamarsi Ardente."
     },
     "columns": [
       {

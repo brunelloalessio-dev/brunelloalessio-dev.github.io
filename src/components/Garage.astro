@@ -34,6 +34,12 @@ const link = [
       <Image class="schermo" src={computer} alt={garage.shots.computer} widths={[480, 820, 1500]} sizes="(max-width: 52rem) 90vw, 51rem" />
       <Image class="telefono" src={telefono} alt={garage.shots.phone} widths={[220, 440]} sizes="(max-width: 52rem) 24vw, 14rem" />
     </div>
+    <div class="fade-in nome">
+      <h3>{garage.name.title}</h3>
+      <p class="motto">{garage.name.motto}</p>
+      <p>{garage.name.text}</p>
+      <p class="cenno">{garage.name.wink}</p>
+    </div>
     <div class="stagger-grid colonne">
       {garage.columns.map((colonna) => (
         <div class="stagger-item">
@@ -71,6 +77,11 @@ const link = [
   .schermate :global(.schermo) { width: 86%; border: 1px solid #37312a; border-radius: 0.9rem; }
   .schermate :global(.telefono) { position: absolute; right: 0; bottom: 0; width: 23%; border: 0.35rem solid #2a2620; border-radius: 2rem; }
   @media (max-width: 40rem) { .schermate :global(.telefono) { border-width: 2px; border-radius: 0.8rem; } }
+  .nome { max-width: 40rem; margin: 0 auto; text-align: center; display: flex; flex-direction: column; gap: 0.9rem; }
+  .nome h3 { margin: 0; color: #e7a33a; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; }
+  .nome .motto { color: #f4efe6; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 700; line-height: 1.25; }
+  .nome p { color: #b8b0a2; line-height: 1.7; }
+  .nome .cenno { color: #d9d1c3; font-style: italic; }
   .colonne { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
   .colonne > div { border-top: 1px solid rgba(231, 163, 58, 0.3); padding-top: 1.25rem; }
   h3 { font-weight: 700; margin-bottom: 0.5rem; }
